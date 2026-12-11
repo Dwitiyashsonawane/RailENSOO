@@ -1,101 +1,352 @@
 # RAILENSO INTELLIGENCE
-### Climate-Aware Coal Supply Chain Intelligence & Disruption Prediction System
+###Predictive Analytics for Coal Supply Chain Disruptions and Thermal Power Plant Efficiency during El Niño using Time-Series
 
-RailENSO Intelligence upgrades the original climate-driven railway risk prototype into an end-to-end coal supply-chain analytics, geospatial logistics, inventory forecasting, risk scoring, climate teleconnection, and disruption simulation platform.
+**An integrated climate-risk analytics, railway disruption prediction, geospatial logistics and coal inventory intelligence platform.**
 
----
+RailENSO Intelligence is an end-to-end decision-support platform designed to analyse the impact of climate variability on India's coal supply chain and thermal power plant fuel availability.
 
-## Architecture Overview
+The platform integrates ENSO and IOD climate indicators, railway disruption prediction using Machine Learning, explainable AI, coal inventory forecasting, geospatial network analysis and scenario-based disruption simulation.
 
-- **Relational & Spatial Database (`src/db/`, `migrations/`):**
-  - Zero-config **SQLite** database (`data/railenso.db`) with 17 relational coal supply-chain tables + the preserved 36 Central India railway segments (`railway_segments`) + configurable thresholds (`risk_config`) + migration tracking (`schema_migrations`).
-  - Production **PostgreSQL + PostGIS** schema parity in `migrations/001_postgres_postgis_schema.sql`.
-  - Strict 5-tier data provenance (`1_VERIFIED_OFFICIAL`, `2_PUBLIC_HISTORICAL`, `3_DERIVED_ANALYTICAL`, `4_SYNTHETIC_DEMONSTRATION`, `5_SCENARIO_ASSUMPTION`).
-- **Preserved Climate-Railway ML Engine (`src/train.py`, `src/predict.py`, `src/explain.py`):**
-  - Multi-class `XGBClassifier` (`models/risk_model.pkl`) across 14 climatic, topographic, hazard, and asset-criticality features with live `shap.TreeExplainer` attributions.
-- **Modular Analytical Services (`src/services/`):**
-  - `supply_chain_service.py`: Overview KPIs, Coal Origins (9 domestic basins & 8 ports), Power Plant intelligence (inventory days, supply gap, supplier dependency %), NetworkX bottleneck ranking, global search.
-  - `geospatial_service.py`: Multi-filter Leaflet map payloads for mines, ports, thermal plants, hubs, railway stations, transport corridors, and climate-railway segments.
-  - `risk_engine.py`: Configurable 6-dimension Risk Analysis Engine (`Climate 20% + Transport 20% + Inventory 25% + Supplier 15% + Demand 10% + Alt Route 10%`) with explicit non-zero uncertainty proxy when inputs are missing, plus TreeSHAP integration.
-  - `climate_service.py`: Dated NOAA ENSO advisories and observed ONI/RONI, BOM DMI/SOI, a published qualitative outlook, regional ERA5 weather context, and a 36-corridor XGBoost what-if evaluator.
-  - `forecasting_service.py`: Pre-trained offline plant demand models (`Moving Average 7d`, `Ridge Regression`, `Random Forest`) evaluated with MAE, RMSE, and MAPE (`models/inventory_forecast.pkl`).
-  - `scenario_simulator.py`: Deterministic What-If simulation across Rail Disruption, Port Delay, Mine Dispatch Reduction, and Climate-Forced Disruption.
-  - `reporting_service.py`: 7 analytical reports exportable as **CSV** and multi-page **PDF**.
-- **REST API & Industrial Control-Room UI (`app/api.py`, `frontend/`):**
-  - **FastAPI** backend exposing `/api/*` endpoints and serving the compiled **React + Vite + Leaflet** dark industrial UI (`frontend/dist`).
+It extends the original climate-driven railway risk prototype into a modular supply-chain intelligence system that supports risk assessment, operational analysis and what-if decision-making.
 
 ---
 
-## Quick Start
+## 1. Key Capabilities
+
+| Module | Capabilities |
+|---|---|
+| Climate Intelligence | ENSO, ONI, RONI, IOD, DMI, SOI and regional weather context |
+| Railway Risk Prediction | Multi-class XGBoost classification across 36 railway segments |
+| Explainable AI | SHAP-based feature attribution and risk interpretation |
+| Coal Supply Chain | Coal mines, ports, thermal plants, suppliers and transport corridors |
+| Inventory Intelligence | Inventory days, supply gaps and demand forecasting |
+| Geospatial Analytics | Interactive Leaflet maps and infrastructure visualization |
+| Risk Assessment | Six-dimensional configurable supply-chain risk engine |
+| Scenario Simulation | Rail disruption, port delays, mine dispatch reduction and climate-driven scenarios |
+| Analytical Reporting | Seven reports with CSV and PDF export |
+
+## 2. System Architecture
+
+RailENSO follows a modular architecture consisting of a relational data layer, analytical services, machine learning components, REST API and interactive frontend.
+
+### Architecture Components
+
+**A. Database and Data Management**
+- Zero-configuration SQLite database with 17 relational coal supply-chain tables.
+- Preserved railway network containing 36 Central India railway segments.
+- Configurable risk thresholds and schema migration tracking.
+- PostgreSQL and PostGIS production-oriented schema parity.
+- Five-tier data provenance classification.
+
+**B. Machine Learning and Explainability**
+- XGBoost multi-class railway risk classification.
+- Fourteen climatic, topographic, hazard and asset-criticality input features.
+- SHAP TreeExplainer for feature-level risk interpretation.
+- Offline plant demand forecasting models.
+
+**C. Analytical Services**
+- `supply_chain_service.py` – Supply-chain KPIs, coal origins, supplier dependencies and network bottlenecks.
+- `geospatial_service.py` – Infrastructure and railway network mapping.
+- `risk_engine.py` – Configurable six-dimensional risk assessment.
+- `climate_service.py` – Climate observations, advisories and railway what-if evaluation.
+- `forecasting_service.py` – Coal inventory and demand forecasting.
+- `scenario_simulator.py` – Disruption scenario simulation.
+- `reporting_service.py` – Analytical report generation and export.
+
+**D. Application Layer**
+- FastAPI REST backend.
+- React and Vite frontend.
+- Leaflet-based interactive geospatial visualization.
+- Industrial control-room dashboard interface.
+
+## 3. Risk Assessment Framework
+
+The platform implements a configurable six-dimensional risk assessment framework.
+
+| Risk Dimension | Weight |
+|---|---:|
+| Climate Risk | 20% |
+| Transport Risk | 20% |
+| Inventory Risk | 25% |
+| Supplier Risk | 15% |
+| Demand Risk | 10% |
+| Alternative Route Risk | 10% |
+| **Total** | **100%** |
+
+The framework combines operational and environmental indicators to generate an integrated supply-chain risk assessment. An explicit non-zero uncertainty proxy is retained when required input information is unavailable.
+
+TreeSHAP integration provides additional insight into the contribution of individual features to railway risk predictions.
+
+## 4. Machine Learning and Forecasting
+
+**Railway Disruption Prediction**
+- Algorithm: XGBoost Classifier.
+- Model: `models/risk_model.pkl`
+- Input: 14 climatic, topographic, hazard and infrastructure-related features.
+- Output: Multi-class railway risk classification.
+- Explainability: SHAP TreeExplainer.
+
+**Inventory Demand Forecasting**
+
+The platform includes three offline forecasting approaches:
+
+1. Moving Average (7-day)
+2. Ridge Regression
+3. Random Forest
+
+Model evaluation uses:
+- Mean Absolute Error (MAE)
+- Root Mean Squared Error (RMSE)
+- Mean Absolute Percentage Error (MAPE)
+
+Model artifact: `models/inventory_forecast.pkl`
+
+## 5. Disruption Scenario Simulation
+
+RailENSO supports deterministic what-if analysis across four disruption categories:
+
+- **Rail Disruption:** Evaluates the impact of railway network interruptions.
+- **Port Delay:** Analyses delays affecting imported coal movement.
+- **Mine Dispatch Reduction:** Simulates reduced coal availability from mining origins.
+- **Climate-Forced Disruption:** Evaluates hypothetical climate-related supply-chain disruptions.
+
+These simulations help assess potential inventory gaps, supply availability and network-level operational consequences.
+
+## 6. Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Machine Learning | XGBoost, Scikit-learn |
+| Explainable AI | SHAP |
+| Data Analysis | Pandas, NumPy |
+| Backend | FastAPI, Uvicorn |
+| Frontend | React, Vite, JavaScript |
+| Geospatial | Leaflet, GeoJSON |
+| Graph Analytics | NetworkX |
+| Database | SQLite, PostgreSQL, PostGIS |
+| Testing | Pytest |
+| Reporting | CSV, PDF |
+
+## 7. Repository Structure
+
+```text
+RailENSO/
+│
+├── app/
+│   ├── api.py
+│   └── app.py
+│
+├── src/
+│   ├── db/
+│   ├── services/
+│   ├── train.py
+│   ├── predict.py
+│   └── explain.py
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   └── dist/
+│
+├── models/
+│   ├── risk_model.pkl
+│   └── inventory_forecast.pkl
+│
+├── data/
+│   └── climate/
+│
+├── migrations/
+├── tests/
+├── Documents/
+│
+├── requirements.txt
+├── requirements-dev.txt
+├── run.bat
+├── run.sh
+└── README.md
+```
+
+*The structure above represents the major project components; additional configuration, data and supporting files are maintained in their respective directories.*
+
+## 8. Installation and Execution
 
 ### Prerequisites
-- Python 3.10+ (tested on Python 3.13)
-- Node.js 18+ (only needed if modifying and rebuilding `frontend/`)
 
-### Install Python Dependencies
+- Python 3.10 or later.
+- Node.js 18 or later (only required when rebuilding the frontend).
+- Git (for repository management).
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/Dwitiyashsonawane/RailENSOO.git
+cd RailENSOO
+```
+
+### Step 2: Install Dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
 
-### Run the Platform (Windows / Linux / macOS)
-Windows:
-```cmd
+### Step 3: Launch the Platform
+
+**Windows**
+
+```powershell
 run.bat
 ```
-Linux / macOS:
+
+**Linux / macOS**
+
 ```bash
 chmod +x run.sh
 ./run.sh
 ```
-Manual launch:
+
+**Manual Launch**
+
 ```bash
-python src/db/seed_coal_network.py
+python -m src.db.seed_coal_network
 python -m uvicorn app.api:app --host 0.0.0.0 --port 8000
 ```
-Open `http://localhost:8000` in your browser.
 
-*(The legacy Streamlit prototype remains available via `python -m streamlit run app/app.py`.)*
+### Step 4: Access the Dashboard
 
----
+Open the following address in your browser:
 
-## Rebuilding Frontend (Optional)
+**http://localhost:8000**
+
+### Optional: Legacy Streamlit Prototype
+
+```bash
+python -m streamlit run app/app.py
+```
+
+## 9. Frontend Development
+
+To modify and rebuild the React frontend:
+
 ```bash
 cd frontend
 npm install
 npm run build
 ```
 
-## Running Automated Tests
+The compiled application is generated in `frontend/dist/`.
+
+## 10. Automated Testing
+
+Install development dependencies:
+
 ```bash
 pip install -r requirements-dev.txt
+```
+
+Run the test suite:
+
+```bash
 python -m pytest tests -v
 ```
 
-## Official India Map
-The supply-chain map uses the Survey of India official boundary vector, generalized at
-1:16 million, reprojected to WGS84 without manual boundary changes. It includes island
-territories and is served locally from `frontend/public/data/india-outline.geojson`.
-Source and archive checksum: `frontend/public/data/india-boundary-source.json`.
-The map is for an overview of the demonstration network, not railway navigation.
+## 11. Climate Data and Geographic Sources
 
----
+The platform incorporates climate information and geographical reference data from the following sources:
 
-## Data Provenance & Limitations
-- Current climate uses the checked-in `data/climate/snapshot.json`, imported into SQLite on application startup. The latest snapshot was collected on 11 December 2026, using the NOAA advisory issued on 10 December: **El Niño**. ONI and RONI are separate three-month indices; BOM DMI and SOI retain their own observation windows.
-- Regional weather uses November 2026 Copernicus ERA5 reanalysis via Open-Meteo at nine regional reference points, compared with the same calendar month in 1991–2020. Reanalysis is a sourced gridded estimate, not a direct IMD station measurement. Flood/heat exposure fields are documented analytical proxies; cyclone exposure is unavailable.
-- The existing synthetic `climate_indicators` table and raw CSV are retained as archived demo/training inputs. The current-condition dashboard reads the sourced `climate_snapshots` and `climate_index_values` tables instead. Six fabricated monthly outlook points have been removed.
-- Railway climate inputs are refreshed from the imported indices and nearest regional weather point. Remaining asset features and trained models are still demonstrations. Updated scores require validation; changing the source data does not establish operational accuracy.
-- Coalfield, port, and thermal power station coordinates and MW capacities reflect public geographical/CEA reference profiles.
-- Operational daily coal stocks, dispatch schedules, rake delays, and illustrative multi-origin supplier allocations represent demonstration datasets clearly labeled in the database and UI (`4_SYNTHETIC_DEMONSTRATION`), and should not be interpreted as live CEA or Indian Railways FOIS feeds.
-- ENSO/IOD climate linkages model probabilistic regional hazard exposure rather than claiming deterministic proof of individual track failures.
+- **NOAA:** ENSO advisories and Oceanic Niño Index observations.
+- **Bureau of Meteorology (BOM):** Dipole Mode Index and Southern Oscillation Index observations.
+- **Copernicus ERA5:** Regional historical weather reanalysis.
+- **Survey of India:** Official generalized India boundary vector.
+- **CEA and public reference profiles:** Thermal power station and infrastructure reference information.
 
-### Refreshing climate sources
-The app works offline using its last verified snapshot and displays its issue date and staleness. To fetch newer source data and update the database, run:
+The official India boundary is generalized at 1:16 million scale, reprojected to WGS84 and served locally through:
+
+`frontend/public/data/india-outline.geojson`
+
+The associated source metadata and archive checksum are maintained in:
+
+`frontend/public/data/india-boundary-source.json`
+
+The map provides an overview of the demonstration network and is not intended for railway navigation.
+
+## 12. Data Provenance and Limitations
+
+RailENSO maintains a five-tier data provenance framework:
+
+| Classification | Description |
+|---|---|
+| 1 | Verified Official |
+| 2 | Public Historical |
+| 3 | Derived Analytical |
+| 4 | Synthetic Demonstration |
+| 5 | Scenario Assumption |
+
+**Climate Data**
+- The checked-in climate snapshot was collected on 11 December 2026, using the NOAA advisory issued on 10 December 2026.
+- The snapshot indicates El Niño conditions.
+- ONI and RONI are maintained as separate three-month indices.
+- BOM DMI and SOI retain their respective observation periods.
+- Regional weather context uses November 2026 Copernicus ERA5 reanalysis at nine regional reference points, compared with the 1991–2020 calendar-month baseline.
+
+**Demonstration Data**
+- Operational coal stocks, dispatch schedules, rake delays and illustrative supplier allocations use synthetic demonstration datasets.
+- These datasets are not live CEA or Indian Railways FOIS operational feeds.
+- Some infrastructure features and trained model outputs remain demonstration components and require further validation.
+
+**Model Limitations**
+- Climate-risk relationships represent probabilistic regional hazard exposure rather than deterministic proof of individual railway failures.
+- Risk scores and forecasting results should not be interpreted as validated operational predictions without further testing against real-world historical operational data.
+- ERA5 is a gridded reanalysis product and not a direct IMD station measurement.
+- Cyclone exposure is currently unavailable.
+
+## 13. Refreshing Climate Data
+
+RailENSO supports offline operation using its latest imported climate snapshot.
+
+To download and import updated climate observations:
+
 ```bash
 python -m src.db.climate_sync --download
 ```
-This downloads NOAA/BOM indices and the latest complete weather month (allowing for ERA5 publication delay), validates them, and recomputes segment/route scores. It does not reseed coal stocks, dispatches or saved scenarios. Network or parse failures retain the last imported database snapshot. Weather-provider rate limits can require a later retry. To reimport the already downloaded sources without network access:
+
+The process:
+1. Retrieves NOAA and BOM climate indices.
+2. Fetches the latest complete available weather month.
+3. Validates downloaded observations.
+4. Updates the local climate database.
+5. Recomputes railway segment and route risk scores.
+
+To reimport already downloaded climate sources without network access:
+
 ```bash
 python -m src.db.climate_sync
 ```
-Source URLs, original responses, checksums and regional reference coordinates are in `data/climate/`. No climate download occurs automatically on startup. The dashboard Refresh button reloads the imported snapshot; it does not fetch new external observations.
+
+Network or parsing failures retain the last successfully imported database snapshot. Climate synchronization does not reseed coal stocks, dispatch schedules or saved scenarios.
+
+**Note:** The dashboard Refresh button reloads the imported snapshot; it does not independently download new external climate observations.
+
+## 14. Project Scope and Future Enhancements
+
+Potential future development includes:
+
+- Integration with verified real-time coal dispatch and railway operational feeds.
+- Expanded historical validation of railway disruption predictions.
+- Improved forecasting using actual plant-level inventory and consumption records.
+- Advanced climate-risk modelling and regional calibration.
+- Production deployment using PostgreSQL and PostGIS.
+- Enhanced alternative-route optimization and operational decision support.
+
+## 15. Academic Project Information
+
+**Project:** RailENSO Intelligence  
+**Domain:** Artificial Intelligence, Machine Learning, Climate Analytics and Supply Chain Management  
+**Project Type:** Problem-Based Learning (PBL)
+
+This project demonstrates the application of Machine Learning, explainable AI, geospatial analytics and data-driven decision support to climate-aware coal supply-chain management.
+
+---
+
+**Repository:** [Dwitiyashsonawane/RailENSOO](https://github.com/Dwitiyashsonawane/RailENSOO)
+
