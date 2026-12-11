@@ -1,5 +1,5 @@
 # RAILENSO INTELLIGENCE
-###Predictive Analytics for Coal Supply Chain Disruptions and Thermal Power Plant Efficiency during El Niño using Time-Series
+### Predictive Analytics for Coal Supply Chain Disruptions and Thermal Power Plant Efficiency during El Niño using Time-Series
 
 **An integrated climate-risk analytics, railway disruption prediction, geospatial logistics and coal inventory intelligence platform.**
 
