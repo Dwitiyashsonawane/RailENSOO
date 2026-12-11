@@ -1,0 +1,103 @@
+date,enso_index,enso_state,iod_index,data_source_label
+2018-01,0.62,El Niño,0.64,Prototype demonstration time-series
+2018-02,0.6,El Niño,0.62,Prototype demonstration time-series
+2018-03,0.9,El Niño,0.94,Prototype demonstration time-series
+2018-04,1.17,El Niño,1.21,Prototype demonstration time-series
+2018-05,0.76,El Niño,1.31,Prototype demonstration time-series
+2018-06,0.75,El Niño,0.94,Prototype demonstration time-series
+2018-07,1.18,El Niño,1.08,Prototype demonstration time-series
+2018-08,0.94,El Niño,0.82,Prototype demonstration time-series
+2018-09,0.58,El Niño,0.18,Prototype demonstration time-series
+2018-10,0.79,El Niño,0.53,Prototype demonstration time-series
+2018-11,0.51,El Niño,0.29,Prototype demonstration time-series
+2018-12,0.49,Neutral,0.62,Prototype demonstration time-series
+2019-01,0.66,El Niño,0.04,Prototype demonstration time-series
+2019-02,0.13,Neutral,-0.22,Prototype demonstration time-series
+2019-03,0.2,Neutral,-0.36,Prototype demonstration time-series
+2019-04,0.52,El Niño,-0.52,Prototype demonstration time-series
+2019-05,0.44,Neutral,-0.15,Prototype demonstration time-series
+2019-06,0.8,El Niño,-0.09,Prototype demonstration time-series
+2019-07,0.51,El Niño,-0.21,Prototype demonstration time-series
+2019-08,0.37,Neutral,-0.57,Prototype demonstration time-series
+2019-09,1.05,El Niño,0.26,Prototype demonstration time-series
+2019-10,0.56,El Niño,-0.43,Prototype demonstration time-series
+2019-11,0.52,El Niño,0.06,Prototype demonstration time-series
+2019-12,0.0,Neutral,0.27,Prototype demonstration time-series
+2020-01,0.04,Neutral,-0.21,Prototype demonstration time-series
+2020-02,-0.01,Neutral,-0.01,Prototype demonstration time-series
+2020-03,-0.56,La Niña,0.0,Prototype demonstration time-series
+2020-04,-0.42,Neutral,0.06,Prototype demonstration time-series
+2020-05,-0.91,La Niña,-0.27,Prototype demonstration time-series
+2020-06,-1.07,La Niña,0.06,Prototype demonstration time-series
+2020-07,-1.36,La Niña,-0.24,Prototype demonstration time-series
+2020-08,-0.91,La Niña,0.28,Prototype demonstration time-series
+2020-09,-1.51,La Niña,-0.27,Prototype demonstration time-series
+2020-10,-1.84,La Niña,0.03,Prototype demonstration time-series
+2020-11,-1.39,La Niña,-0.3,Prototype demonstration time-series
+2020-12,-1.85,La Niña,-0.51,Prototype demonstration time-series
+2021-01,-1.39,La Niña,-0.19,Prototype demonstration time-series
+2021-02,-1.77,La Niña,-0.89,Prototype demonstration time-series
+2021-03,-1.41,La Niña,-0.57,Prototype demonstration time-series
+2021-04,-0.8,La Niña,-0.21,Prototype demonstration time-series
+2021-05,-0.4,Neutral,-0.75,Prototype demonstration time-series
+2021-06,-0.27,Neutral,-0.45,Prototype demonstration time-series
+2021-07,-0.08,Neutral,-0.44,Prototype demonstration time-series
+2021-08,0.13,Neutral,-0.32,Prototype demonstration time-series
+2021-09,0.06,Neutral,-0.8,Prototype demonstration time-series
+2021-10,0.44,Neutral,-0.66,Prototype demonstration time-series
+2021-11,0.66,El Niño,-0.19,Prototype demonstration time-series
+2021-12,1.15,El Niño,0.03,Prototype demonstration time-series
+2022-01,1.03,El Niño,0.04,Prototype demonstration time-series
+2022-02,0.53,El Niño,-0.07,Prototype demonstration time-series
+2022-03,1.04,El Niño,0.07,Prototype demonstration time-series
+2022-04,0.83,El Niño,0.28,Prototype demonstration time-series
+2022-05,0.7,El Niño,0.37,Prototype demonstration time-series
+2022-06,0.95,El Niño,0.42,Prototype demonstration time-series
+2022-07,0.98,El Niño,1.08,Prototype demonstration time-series
+2022-08,0.89,El Niño,0.87,Prototype demonstration time-series
+2022-09,0.4,Neutral,0.41,Prototype demonstration time-series
+2022-10,0.49,Neutral,0.89,Prototype demonstration time-series
+2022-11,0.63,El Niño,0.67,Prototype demonstration time-series
+2022-12,0.78,El Niño,1.11,Prototype demonstration time-series
+2023-01,0.42,Neutral,1.0,Prototype demonstration time-series
+2023-02,0.5,El Niño,0.6,Prototype demonstration time-series
+2023-03,0.28,Neutral,0.78,Prototype demonstration time-series
+2023-04,0.27,Neutral,0.57,Prototype demonstration time-series
+2023-05,0.76,El Niño,0.75,Prototype demonstration time-series
+2023-06,0.86,El Niño,0.89,Prototype demonstration time-series
+2023-07,0.44,Neutral,0.13,Prototype demonstration time-series
+2023-08,0.61,El Niño,-0.02,Prototype demonstration time-series
+2023-09,0.32,Neutral,-0.31,Prototype demonstration time-series
+2023-10,-0.09,Neutral,-0.59,Prototype demonstration time-series
+2023-11,-0.03,Neutral,-0.51,Prototype demonstration time-series
+2023-12,0.06,Neutral,-0.46,Prototype demonstration time-series
+2024-01,-0.56,La Niña,-0.79,Prototype demonstration time-series
+2024-02,-0.39,Neutral,-0.61,Prototype demonstration time-series
+2024-03,-1.65,La Niña,-1.2,Prototype demonstration time-series
+2024-04,-0.99,La Niña,-0.69,Prototype demonstration time-series
+2024-05,-1.34,La Niña,-1.11,Prototype demonstration time-series
+2024-06,-1.56,La Niña,-0.51,Prototype demonstration time-series
+2024-07,-1.53,La Niña,-0.8,Prototype demonstration time-series
+2024-08,-2.06,La Niña,-1.2,Prototype demonstration time-series
+2024-09,-1.57,La Niña,-0.89,Prototype demonstration time-series
+2024-10,-1.32,La Niña,-0.34,Prototype demonstration time-series
+2024-11,-0.89,La Niña,-0.16,Prototype demonstration time-series
+2024-12,-1.18,La Niña,0.01,Prototype demonstration time-series
+2025-01,-1.01,La Niña,0.13,Prototype demonstration time-series
+2025-02,-0.66,La Niña,0.24,Prototype demonstration time-series
+2025-03,-0.03,Neutral,0.41,Prototype demonstration time-series
+2025-04,0.1,Neutral,0.34,Prototype demonstration time-series
+2025-05,0.16,Neutral,0.56,Prototype demonstration time-series
+2025-06,0.66,El Niño,0.99,Prototype demonstration time-series
+2025-07,0.76,El Niño,0.83,Prototype demonstration time-series
+2025-08,1.14,El Niño,0.61,Prototype demonstration time-series
+2025-09,0.84,El Niño,0.64,Prototype demonstration time-series
+2025-10,1.01,El Niño,0.62,Prototype demonstration time-series
+2025-11,1.02,El Niño,0.24,Prototype demonstration time-series
+2025-12,0.74,El Niño,0.18,Prototype demonstration time-series
+2026-01,1.13,El Niño,0.22,Prototype demonstration time-series
+2026-02,1.04,El Niño,-0.17,Prototype demonstration time-series
+2026-03,0.89,El Niño,-0.03,Prototype demonstration time-series
+2026-04,0.73,El Niño,-0.12,Prototype demonstration time-series
+2026-05,0.34,Neutral,-0.23,Prototype demonstration time-series
+2026-06,0.5,Neutral,-0.16,Prototype demonstration time-series

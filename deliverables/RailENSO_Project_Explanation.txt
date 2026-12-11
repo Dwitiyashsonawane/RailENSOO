@@ -1,0 +1,196 @@
+RailENSO Project Explanation
+
+Climate-Aware Coal Supply Chain Risk and Inventory Forecasting
+
+Documentation reference for the implemented end semester project, 10 December 2026
+
+1  Purpose and project summary
+
+RailENSO is a web-based academic decision-support prototype that helps a user examine how coal supply disruptions could affect thermal power plant fuel availability. It connects mines and import ports to transport routes and receiving plants, then combines inventory, transport performance, climate exposure and supplier dependence into a risk view.
+
+Reusable abstract
+
+Reliable coal delivery is necessary for maintaining fuel availability at coal-fired thermal power plants. RailENSO integrates a demonstration coal supply network, plant inventory records, consumption history and climate-related railway risk indicators in a single analytical platform. The system uses an XGBoost classifier with SHAP explanations for railway segment risk, NetworkX for supply-network analysis, and moving-average, Ridge Regression and Random Forest models for coal consumption forecasting. A configurable risk engine combines six dimensions into a composite score. Users can inspect the supply network on an official Survey of India outline, explore projected coal stock and compare assumed rail, port, mine and climate disruption scenarios. A FastAPI backend serves a React and Leaflet dashboard and provides CSV and PDF reporting. The implementation demonstrates an integrated planning workflow using public reference profiles and synthetic operating data. Independent historical validation is required before interpreting its outputs as operational disruption predictions.
+
+Problem and objectives
+
+A plant can face a coal shortage because of a delivery interruption even when coal exists at its source. Separate views of stock, routes and weather make these dependencies difficult to inspect. The project brings those views together so that a user can identify exposed links and examine their consequences for the receiving plant.
+
+Represent coal origins, transport links and receiving plants in a connected network.
+
+Assess route vulnerability and explain the factors contributing to risk.
+
+Forecast consumption and project coal stock under stated inflow assumptions.
+
+Support what-if analysis and export evidence for discussion and planning.
+
+
+
+2  How the project works
+
+End-to-end workflow
+
+Load the network. The backend opens the SQLite database and initializes seed data when necessary. The stored records describe mines, ports, plants, routes, supply relationships, daily inventory and consumption.
+
+Prepare the analytics. The services read the latest inventory, associated route segments and operating indicators. Saved model artifacts support inference without retraining on each page request.
+
+Assess exposure. The railway model estimates a segment risk class. The supply-chain engine combines climate, transport, inventory, supplier, demand and route-redundancy components into a route score.
+
+Display the network. The browser requests data from the API and renders facilities and corridors on the India map. Filters narrow the view to a plant, origin, state, transport mode or risk category.
+
+Forecast consumption and stock. A selected model estimates future daily consumption. The system assumes recent average incoming supply continues and applies a stock balance over the forecast horizon.
+
+Explore a disruption. The user selects an affected route, mine, port or climate setting. The simulator reduces relevant route throughput and calculates the resulting plant stock and coverage.
+
+Review or export. Dashboard tables and charts show risk, forecasts and scenario outputs. Seven report categories support CSV and PDF export.
+
+Illustrative stock calculation
+
+Assume a plant holds 100,000 tonnes of coal, consumes 10,000 tonnes per day and normally receives 9,000 tonnes per day. These are explanatory assumptions, not measurements from a project plant. Current stock coverage is 100,000 ÷ 10,000 = 10 days.
+
+If a disruption removes 4,000 tonnes of daily inflow for five days, assumed inflow becomes 5,000 tonnes per day. Projected stock becomes 100,000 + (5,000 − 10,000) × 5 = 75,000 tonnes, or 7.5 days of coverage. Without the disruption, stock at the same horizon would be 95,000 tonnes. The disruption therefore accounts for 20,000 tonnes of additional depletion.
+
+The current simulator compares the future scenario stock with starting stock. Its displayed delta can therefore include normal depletion. A matched future baseline, as illustrated above, is a recommended improvement.
+
+
+
+3  Architecture and modules
+
+The application follows a browser, API, service and data architecture. React handles user interaction, FastAPI receives requests, Python services perform analytics, and SQLite stores the network and operating records. Saved model files provide trained estimators. Leaflet renders the geographic view.
+
+Layer or module	Responsibility
+React dashboard	Overview, origins, plants, transportation, inventory, risk, climate, simulation and reports.
+FastAPI backend	Receives /api requests, validates inputs, invokes services and serves the compiled frontend.
+SQLite database	Stores supply-chain entities, relationships, time series, risk configuration and saved scenarios.
+Supply-chain and geospatial services	Calculate KPIs, supplier dependence, network bottlenecks and filtered map payloads.
+Climate and risk services	Expose climate indicators, run corridor scenarios and combine route-risk components.
+Forecasting service	Loads saved consumption models and projects stock using assumed future inflow.
+Scenario and reporting services	Estimate assumed disruption impacts, save comparisons and export CSV/PDF reports.
+
+
+
+Example request flow
+
+When a user chooses the Inventory and Demand page, the frontend calls /api/inventory with a plant, model and forecast horizon. The backend reads that plant’s historical consumption and inventory, builds lag features, runs the selected estimator and returns historical values, forecasts and projected coverage. React displays the returned series and evaluation information.
+
+Technology choices
+
+Python provides data preparation and analytics through pandas, NumPy, scikit-learn, XGBoost and SHAP. NetworkX represents network relationships. FastAPI provides the REST interface. React and Vite provide the web interface, while Leaflet displays facilities and routes. The runtime database is SQLite. A PostgreSQL/PostGIS migration exists, but the current database connector does not switch to PostgreSQL.
+
+
+
+4  Railway risk and explainability
+
+XGBoost classification
+
+The classifier takes 14 ordered features: rainfall, rainfall anomaly, temperature, temperature anomaly, ENSO index, IOD index, elevation, slope, flood frequency, landslide frequency, heat exposure, population exposure, track length and asset criticality. XGBoost combines decision trees to estimate probabilities for LOW, MEDIUM and HIGH classes. The class with the highest probability becomes the predicted label.
+
+The displayed continuous railway score is computed as: R = 0.16 × P(LOW) + 0.50 × P(MEDIUM) + 0.85 × P(HIGH). The code clips and rounds this value for display. Multiplying R by 100 produces a severity index on a percentage-like scale. It does not establish the real-world probability that a disruption will occur.
+
+SHAP explanations
+
+SHAP attributes the selected model output to individual input features relative to a model baseline. The dashboard can show which inputs increase or decrease the model’s high-risk output. This helps explain the classifier’s behaviour. It does not prove that an input caused an actual disruption, and it does not explain every rule in the separate composite supply-chain score.
+
+Composite supply-chain score
+
+Risk dimension	Default weight
+Climate exposure	20%
+Transportation performance	20%
+Plant inventory	25%
+Supplier dependence	15%
+Demand pressure	10%
+Alternative route vulnerability	10%
+
+
+
+The risk engine normalizes configured weights and calculates the weighted sum of component scores on a 0–100 scale. Defaults classify scores below 25 as LOW, 25 to below 50 as MODERATE, 50 to below 75 as HIGH, and 75 or more as CRITICAL. Missing components receive an explicit 50/100 proxy, and the engine reports completeness separately.
+
+These weights, thresholds and component formulas express modelling assumptions. The score is useful for comparing the demonstration records under the same rules. It is not a calibrated event probability or an independently validated operational alarm.
+
+
+
+5  Forecasting and simulation methods
+
+Consumption forecasting and inventory projection
+
+The forecasting target is daily coal consumption. For each plant, the service creates one-, two- and three-day consumption lags, the previous seven days’ mean and standard deviation, day of week, month and installed capacity. A chronological split assigns the first 80% of each plant’s usable records to training and the remaining 20% to testing. The saved training artifact contains 924 training and 238 test rows.
+
+The seven-day moving average is the baseline. Ridge Regression learns a regularized linear relationship between features and consumption. Random Forest combines multiple regression trees. Future predictions run recursively: each predicted consumption value contributes to later forecast features.
+
+Stock balance: next stock = max(0, current stock + assumed incoming coal − predicted consumption). Coverage days = stock ÷ daily consumption. Future inflow follows the trailing 14-day historical average. Coverage measures fuel availability, not thermal conversion efficiency.
+
+Saved demonstration evaluation	MAE, t/day	RMSE, t/day	MAPE
+Moving average, 7 days	1,419.0	1,890.1	4.00%
+Ridge Regression	1,422.9	1,911.5	4.02%
+Random Forest	1,491.3	2,055.9	4.12%
+
+
+
+Lower error is better. The baseline has the lowest saved RMSE, although the UI defaults to Ridge. These results describe one-step test predictions on demonstration records; they do not establish accuracy for a recursive 14-day forecast.
+
+Four scenario types
+
+Rail disruption reduces throughput on a selected route or linked segment. Port delay reduces throughput from the selected port. Mine reduction decreases dispatch on routes from the selected mine. Climate forcing changes climate inputs, reevaluates segment scores and applies an assumed score-to-throughput-loss rule.
+
+The simulator aggregates affected route volumes by receiving plant, projects inventory over the chosen duration, and reports disrupted tonnes, coverage and spare alternative capacity. Spare route capacity does not establish supplier availability, rake access or feasible rerouting. The simulator is deterministic under its selected assumptions, rather than a trained disruption-duration predictor.
+
+
+
+6  Data, map and verification
+
+Project data and provenance
+
+The reviewed database contains nine coal origins, eight ports, fourteen power plants, twenty-two supply routes and thirty-six climate railway segments. Plant consumption contains 1,260 daily rows spanning 12 September to 10 December 2026. These counts describe the project snapshot, not the national coal supply network.
+
+The provenance taxonomy distinguishes verified official data, public historical data, derived analytics, synthetic demonstration data and scenario assumptions. Public geographical profiles provide reference context. Daily stocks, dispatch schedules, rake delays and supplier allocations include synthetic demonstration records. Neither a realistic facility name nor a plausible coordinate makes an operating value live or officially verified.
+
+Official India outline
+
+The supply-chain map uses the Survey of India official boundary vector, generalized at 1:16 million. Coordinate reprojection converts the supplied boundary to WGS84 while retaining the mainland and island geometries. The application serves the file locally, fits the country in the initial view and keeps its boundary layer below the supply markers. Source metadata and the original archive checksum are retained with the map assets.
+
+Facility markers use stored latitude and longitude. Transport links illustrate the demonstration network. The official country outline does not verify individual coal routes or provide surveyed railway alignments. ENSO, SOI and IOD displays provide climate context and assumed outlooks; they should not be presented as an automatically updated official forecast feed.
+
+Verification evidence
+
+All 15 platform and regression tests passed during the review. Checks include core API flows, report formats, invalid target handling and risk configuration validation.
+
+SQLite integrity and foreign-key checks passed. The production frontend build also passed.
+
+The supply-chain map loaded in a browser without observed JavaScript page errors in the checked map and overview flow. Encoded file traversal returned 404 after correction.
+
+Saved railway model metrics show 91.01% accuracy and 0.9079 weighted F1 on 178 synthetic test records. High-risk recall is 72.41%, with 21 of 29 high-risk cases correctly classified.
+
+Software tests establish checked application behaviour. They do not establish field accuracy, causal climate relationships or operational safety. The review used a disposable database copy and did not retrain the saved models.
+
+
+
+7  Using this explanation in other documents
+
+Document section	Material to use
+Abstract or synopsis	Use the reusable abstract and the problem/objectives in section 1.
+System design or architecture	Use the request flow and module responsibilities in section 3. Add a diagram based on the browser, API, services and database.
+Methodology	Use sections 4 and 5. Define the prediction target, input features, score formulas, split method and inflow assumptions.
+Implementation and results	Describe the working sequence in section 2 and the verified scope and saved results in sections 5 and 6.
+Conclusion and future work	Use the scope statement below and identify real-data validation, matched scenario baselines and deployment controls as future work.
+
+
+
+Recommended scope statement
+
+RailENSO demonstrates an integrated planning workflow for climate-aware coal supply-chain risk analysis and plant inventory forecasting. Its contribution is the connection of network, inventory, climate and scenario views in a working web application. Validation on real historical disruptions and plant operating records remains necessary before operational deployment.
+
+Claims to keep accurate
+
+Describe XGBoost, SHAP, moving averages, Ridge, Random Forest and NetworkX as implemented methods. GNN and Temporal Fusion Transformer are future extensions.
+
+Describe inventory coverage and consumption forecasts. Thermal efficiency, heat-rate prediction and measured generation improvement are outside the current implementation.
+
+Use “synthetic demonstration test accuracy” for the saved 91.01% result. Do not describe it as proven real-world disruption accuracy.
+
+Describe scenario outputs as assumption-dependent estimates. Match baseline and scenario horizons before attributing stock changes solely to disruption.
+
+Code and evidence locations
+
+Architecture: app/api.py and frontend/src/App.jsx. Database: src/db/database.py and src/db/seed_coal_network.py. Railway model: src/train.py, src/predict.py and src/explain.py. Analytics: src/services/. Saved results: outputs/metrics/evaluation_metrics.json and models/inventory_forecast.pkl. Validation: tests/test_platform.py and tests/test_review_regressions.py. Map lineage: frontend/public/data/india-boundary-source.json.
+
+The existing docs/methodology.md contains descriptions that do not fully match the reviewed code, including its split description and some reported class metrics. Use the implemented code and saved metrics as the basis for new documentation.

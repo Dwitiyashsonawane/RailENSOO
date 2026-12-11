@@ -1,0 +1,169 @@
+RAILENSO INTELLIGENCE — END SEMESTER PROJECT REVIEW
+Review date: 10 December 2026
+
+ASSESSMENT
+The repository is a functioning academic prototype for coal supply-chain analytics,
+inventory forecasting and climate-related railway risk exploration. It does not yet
+establish reliable real-world disruption prediction or thermal power plant efficiency
+improvement. Treat the saved model metrics as demonstration results.
+
+PROJECT VERIFICATION
+- Original test suite: 5 passed after supplying the missing TestClient dependency.
+- Full suite after fixes: 15 passed, including 10 added regression cases.
+- SQLite PRAGMA integrity_check: ok.
+- SQLite PRAGMA foreign_key_check: no violations.
+- Frontend production build: passed.
+- Browser: rebuilt supply-chain map loaded the local official boundary. No JavaScript
+  page errors occurred in the checked map and overview flow.
+- Seven CSV/PDF report types and all four scenario types are exercised by the original
+  suite. The full user interaction of every page was not separately browser-tested.
+- Third-party SHAP/NumPy/joblib deprecation warnings remain. They did not fail tests.
+- Tests and simulations used a disposable database copy. The supplied database was
+  not reseeded and saved model files were not retrained.
+
+INDIA MAP — CORRECTED
+The hand-entered polygon has been replaced with the official Survey of India boundary
+vector downloaded directly from the government source. The dataset includes mainland
+and island territories (1,151 polygon parts), with bounds approximately 68.1775–97.4129 E
+and 6.7528–37.0883 N. Coordinate conversion used the provided Lambert Conformal Conic
+projection and WGS84 output. No manual tracing, simplification or boundary clipping was
+applied. The initial view fits the whole country. The official boundary has its own
+lower rendering layer, so it cannot obscure supply-chain markers.
+
+Source page: https://surveyofindia.gov.in/pages/outline-maps-of-india
+Original vector: https://surveyofindia.gov.in/documents/Outline_of_India.rar
+Source checksum and conversion details: frontend/public/data/india-boundary-source.json
+Runtime file: frontend/public/data/india-outline.geojson
+
+The source is generalized at 1:16 million. It is suitable for an overview map, not
+survey-grade railway navigation. Official national boundaries do not make the modelled
+transport corridors or synthetic operating values official. The optional OSM tiles
+were removed so a separate map provider cannot display a conflicting boundary.
+
+DEFECTS FOUND AND FIXED
+1. High: path traversal in static file serving.
+   An encoded URL containing ../../README.md returned the repository README outside
+   frontend/dist. The handler now resolves the requested path and verifies that it
+   remains inside the frontend directory. Regression test verifies a 404 response
+   while legitimate local map data remains accessible.
+   Location: app/api.py, serve_spa.
+
+2. High: invalid scenario IDs silently changed the requested target.
+   MINE_REDUCTION with target DOES-NOT-EXIST returned 200 and simulated MINE-JHA-01.
+   Similar fallbacks existed for ports, routes and climate segments. Invalid targets
+   now raise a validation error rather than saving a different simulation. ALL remains
+   the explicit supported target for all climate corridors.
+   Location: src/services/scenario_simulator.py.
+
+3. High: invalid risk settings could produce meaningless scores.
+   A request setting all six weights to zero returned 200 and stored zero weights.
+   Validation now rejects all-zero totals, negative/non-finite values, unknown keys,
+   inverted inventory bands and invalid risk bands before writing anything.
+   Locations: src/services/risk_engine.py and app/api.py.
+
+4. Medium: unknown inventory plant IDs silently selected the first plant.
+   An unknown ID returned 200 with another plant's forecast. It now returns 404.
+   Locations: src/services/forecasting_service.py and app/api.py.
+
+5. Medium: test installation was incomplete.
+   Test collection failed because the installed Starlette expected httpx2, which was
+   absent. requirements-dev.txt now declares TestClient transports for current and
+   older Starlette releases. README testing instructions include the complete suite.
+   The project still lacks a fully locked and independently reproduced environment.
+
+6. Presentation mismatch — corrected in the updated PPT.
+   The previous slides claimed trained Graph Neural Networks and Temporal Fusion
+   Transformers. The repository implements XGBoost, SHAP, Ridge, Random Forest,
+   moving-average forecasting and NetworkX graph analytics. The updated 17-slide
+   presentation describes those implementations and their actual evidence.
+
+REMAINING DEFECTS AND LIMITATIONS, IN PRIORITY ORDER
+1. Model validity: synthetic outcomes do not prove real disruption prediction.
+   The saved classification results are explicitly labelled as synthetic demonstration
+   metrics. Overall accuracy is 91.01%, but high-risk recall is only 72.41% (21/29).
+   Eight high-risk test cases fall into the medium class. A random stratified split
+   also does not establish generalization to future periods or unseen corridors.
+   Next: obtain dated incident labels, use temporal/corridor holdouts, compare simple
+   baselines and evaluate probability calibration before making operational claims.
+   Evidence: outputs/metrics/evaluation_metrics.json; src/train.py;
+   src/preprocessing.py; src/generate_demo_data.py.
+
+2. Forecast evaluation and default model do not align.
+   Saved results (MAE / RMSE in tonnes per day; MAPE in percent):
+     Moving average 7d: 1419.0 / 1890.1 / 4.00
+     Ridge regression:  1422.9 / 1911.5 / 4.02
+     Random forest:     1491.3 / 2055.9 / 4.12
+   The baseline wins on this saved test set, while the UI defaults to Ridge. These
+   metrics evaluate one-step predictions using observed lagged values. The UI's 7–30
+   day recursive forecast has not received an equivalent horizon-specific evaluation.
+   It also lacks prediction intervals and assumes recent inflows continue.
+   Next: evaluate rolling-origin forecasts at 7, 14 and 30 days per plant, show the
+   baseline, use the validated recommended model and publish uncertainty intervals.
+   Evidence: models/inventory_forecast.pkl; src/services/forecasting_service.py;
+   frontend/src/App.jsx.
+
+3. Scenario baseline compares different times.
+   baseline_coverage_days uses today's stock, whereas simulated_coverage_days uses
+   stock at the end of the selected duration. The delta therefore mixes normal stock
+   evolution with disruption effects. total_supply_gap_tonnes measures a flow deficit
+   before applying starting stock, so it should not be interpreted as unmet burn after
+   buffer inventory. Zero disruption is also disallowed, preventing a control run.
+   Next: project both undisrupted and disrupted inventory over the same duration,
+   report their difference, and calculate unmet demand after the stock buffer.
+   Evidence: src/services/scenario_simulator.py, plant impact calculations;
+   app/api.py, ScenarioRunRequest.
+
+4. Rerouting and climate throughput loss are heuristic.
+   Spare route capacity alone does not establish available mine dispatch, contractual
+   access, rake capacity, travel time or independent shared corridors. The simulator
+   reports spare alternatives but does not solve a constrained rerouting problem.
+   The climate probability-to-throughput mapping is an assumed formula, not a fitted
+   empirical loss relationship. Avoid describing its results as optimized logistics.
+   Evidence: src/services/scenario_simulator.py.
+
+5. Thermal efficiency prediction is absent.
+   Stock coverage, consumption and plant load factor are not thermodynamic efficiency.
+   The project does not validate heat rate, useful energy output per fuel input, or
+   measured efficiency improvement. The updated deck narrows its claims accordingly.
+   Next: add independently measured generation, fuel calorific value and heat-rate
+   outcomes if efficiency must remain a graded requirement.
+
+6. Access control and freshness need work before a public deployment.
+   Configuration updates, risk refreshes and scenario creation have no authentication
+   or authorization. CORS allows all origins. The health date and dashboard date ranges
+   contain fixed dates, so the screen can imply freshness after the seed data expires.
+   Next: protect write endpoints, restrict origins and show actual observation times.
+   Evidence: app/api.py; frontend/src/App.jsx.
+
+7. PostgreSQL/PostGIS is not implemented as the runtime backend.
+   A migration file exists, but DatabaseManager.connect always opens sqlite3. Reading
+   DATABASE_URL does not connect to PostgreSQL. Claim schema availability only.
+   Next: implement and integration-test the database adapter if PostGIS is required.
+   Evidence: src/db/database.py; migrations/001_postgres_postgis_schema.sql.
+
+8. Data lineage and scalability need stronger evidence.
+   Daily stock, dispatch, delays and allocations remain demonstrations. Public entity
+   profiles need field-level dated citations. The coordinate validator checks only a
+   bounding box, not actual containment in India. The unmodified official boundary is
+   about 24 MB and merits compression/caching for slow devices or networks.
+   Next: add dated source records, geometry containment tests and HTTP compression.
+
+PRESENTATION HANDOFF
+RailENSO_End_Sem_Updated.pptx preserves the supplied college branding, team and guide.
+It includes the current architecture, official India map, provenance, saved evaluation
+results, scenario limitations, verification, future work and traceable references.
+The previous unsupported animation timing was not retained by the presentation import.
+The original uploaded PowerPoint is unchanged. The updated copy is a separate file.
+
+SUGGESTED VIVA POSITION
+Describe this as an integrated academic prototype. Explain that XGBoost estimates a
+synthetic corridor risk class, the composite score is a configurable risk index, the
+demand models forecast consumption, and scenario outputs depend on assumptions.
+Do not claim trained GNN/TFT models, live railway feeds, validated thermal efficiency
+prediction or proven field accuracy.
+
+REPRODUCING TESTS
+Use a fresh virtual environment, install requirements-dev.txt and run:
+  python -m pytest tests -v
+For non-destructive review runs, set RAILENSO_DB_PATH to a disposable copy of the seeded
+database before starting the process. The existing suite saves demonstration scenarios.

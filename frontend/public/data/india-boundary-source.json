@@ -1,0 +1,18 @@
+{
+  "publisher": "Survey of India, Government of India",
+  "source_page": "https://surveyofindia.gov.in/pages/outline-maps-of-india",
+  "source_download": "https://surveyofindia.gov.in/documents/Outline_of_India.rar",
+  "retrieved_on": "2026-12-10",
+  "archive_sha256": "1b4be557f43c56a9d6fd4d6808cc83d86ea74d02c0ff7f2c5cd33b0586d2c16e",
+  "original_crs": "PROJCS[\"LCC_WGS84\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",24],PARAMETER[\"central_meridian\",80],PARAMETER[\"standard_parallel_1\",12.472944],PARAMETER[\"standard_parallel_2\",35.172806],PARAMETER[\"false_easting\",4000000],PARAMETER[\"false_northing\",4000000],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+  "output_crs": "EPSG:4326",
+  "processing": "Coordinate reprojection only. No boundary simplification, manual tracing or clipping.",
+  "scale_note": "Source generalized at 1:16 million, for overview display. Not survey-grade route navigation.",
+  "bounds": [
+    68.17751186879362,
+    6.752782631992961,
+    97.41289651394186,
+    37.088341773350855
+  ],
+  "polygon_count": 1151
+}

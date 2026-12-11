@@ -1,0 +1,4563 @@
+{
+  "snapshot_date": "2026-12-11",
+  "current_signal": {
+    "issued_date": "2026-12-10",
+    "enso_phase": "El Niño",
+    "advisory_status": "El Niño Advisory",
+    "outlook": "A strong-to-very strong El Niño is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
+    "source_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+    "oni_enso_index": 2.73,
+    "oni_season": "SON 2026",
+    "oni_period_end": "2026-11-30",
+    "roni_index": 2.15,
+    "roni_season": "SON 2026",
+    "period_month": "2026-10",
+    "iod_dmi_index": 0.44,
+    "soi_index": -8.9,
+    "dmi_observation": {
+      "metric": "DMI",
+      "value": 0.44,
+      "period": "2026-12-06",
+      "period_end": "2026-12-06",
+      "units": "°C",
+      "aggregation": "weekly mean",
+      "source_url": "https://www.bom.gov.au/climate/enso/",
+      "source_sha256": "a079446e239b7e3987d63a00245ef285c1956e0b5faf7a32be571f98a16be7e0"
+    },
+    "soi_observation": {
+      "metric": "SOI",
+      "value": -8.9,
+      "period": "2026-12-06",
+      "period_end": "2026-12-06",
+      "units": "Troup SOI",
+      "aggregation": "30-day mean",
+      "source_url": "https://www.bom.gov.au/climate/enso/",
+      "source_sha256": "a079446e239b7e3987d63a00245ef285c1956e0b5faf7a32be571f98a16be7e0"
+    },
+    "data_classification": "1_VERIFIED_OFFICIAL"
+  },
+  "historical_series": [
+    {
+      "period_month": "2018-01",
+      "oni_enso_index": -0.71,
+      "roni_index": -1.08,
+      "iod_dmi_index": -0.2,
+      "season": "DJF 2018",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2018-02",
+      "oni_enso_index": -0.67,
+      "roni_index": -1.04,
+      "iod_dmi_index": 0.216,
+      "season": "JFM 2018",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2018-03",
+      "oni_enso_index": -0.55,
+      "roni_index": -0.9,
+      "iod_dmi_index": -0.12,
+      "season": "FMA 2018",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2018-04",
+      "oni_enso_index": -0.35,
+      "roni_index": -0.69,
+      "iod_dmi_index": -0.083,
+      "season": "MAM 2018",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2018-05",
+      "oni_enso_index": -0.07,
+      "roni_index": -0.33,
+      "iod_dmi_index": 0.122,
+      "season": "AMJ 2018",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2018-06",
+      "oni_enso_index": 0.13,
+      "roni_index": -0.02,
+      "iod_dmi_index": 0.155,
+      "season": "MJJ 2018",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2018-07",
+      "oni_enso_index": 0.2,
+      "roni_index": 0.08,
+      "iod_dmi_index": 0.053,
+      "season": "JJA 2018",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2018-08",
+      "oni_enso_index": 0.3,
+      "roni_index": 0.16,
+      "iod_dmi_index": 0.121,
+      "season": "JAS 2018",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2018-09",
+      "oni_enso_index": 0.52,
+      "roni_index": 0.35,
+      "iod_dmi_index": 0.604,
+      "season": "ASO 2018",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2018-10",
+      "oni_enso_index": 0.82,
+      "roni_index": 0.62,
+      "iod_dmi_index": 0.684,
+      "season": "SON 2018",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2018-11",
+      "oni_enso_index": 1.04,
+      "roni_index": 0.82,
+      "iod_dmi_index": 0.5,
+      "season": "OND 2018",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2018-12",
+      "oni_enso_index": 1.05,
+      "roni_index": 0.78,
+      "iod_dmi_index": 0.309,
+      "season": "NDJ 2018",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2019-01",
+      "oni_enso_index": 0.99,
+      "roni_index": 0.68,
+      "iod_dmi_index": 0.387,
+      "season": "DJF 2019",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2019-02",
+      "oni_enso_index": 0.94,
+      "roni_index": 0.64,
+      "iod_dmi_index": 0.416,
+      "season": "JFM 2019",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2019-03",
+      "oni_enso_index": 0.87,
+      "roni_index": 0.57,
+      "iod_dmi_index": 0.225,
+      "season": "FMA 2019",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2019-04",
+      "oni_enso_index": 0.82,
+      "roni_index": 0.53,
+      "iod_dmi_index": 0.258,
+      "season": "MAM 2019",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2019-05",
+      "oni_enso_index": 0.71,
+      "roni_index": 0.37,
+      "iod_dmi_index": 0.54,
+      "season": "AMJ 2019",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2019-06",
+      "oni_enso_index": 0.59,
+      "roni_index": 0.24,
+      "iod_dmi_index": 0.605,
+      "season": "MJJ 2019",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2019-07",
+      "oni_enso_index": 0.38,
+      "roni_index": 0.04,
+      "iod_dmi_index": 0.597,
+      "season": "JJA 2019",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2019-08",
+      "oni_enso_index": 0.2,
+      "roni_index": -0.12,
+      "iod_dmi_index": 0.436,
+      "season": "JAS 2019",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2019-09",
+      "oni_enso_index": 0.31,
+      "roni_index": -0.01,
+      "iod_dmi_index": 0.892,
+      "season": "ASO 2019",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2019-10",
+      "oni_enso_index": 0.51,
+      "roni_index": 0.15,
+      "iod_dmi_index": 0.964,
+      "season": "SON 2019",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2019-11",
+      "oni_enso_index": 0.72,
+      "roni_index": 0.29,
+      "iod_dmi_index": 0.835,
+      "season": "OND 2019",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2019-12",
+      "oni_enso_index": 0.75,
+      "roni_index": 0.22,
+      "iod_dmi_index": 0.243,
+      "season": "NDJ 2019",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2020-01",
+      "oni_enso_index": 0.71,
+      "roni_index": 0.14,
+      "iod_dmi_index": 0.173,
+      "season": "DJF 2020",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2020-02",
+      "oni_enso_index": 0.66,
+      "roni_index": 0.1,
+      "iod_dmi_index": 0.054,
+      "season": "JFM 2020",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2020-03",
+      "oni_enso_index": 0.57,
+      "roni_index": 0.02,
+      "iod_dmi_index": 0.019,
+      "season": "FMA 2020",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2020-04",
+      "oni_enso_index": 0.33,
+      "roni_index": -0.25,
+      "iod_dmi_index": -0.011,
+      "season": "MAM 2020",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2020-05",
+      "oni_enso_index": 0.04,
+      "roni_index": -0.55,
+      "iod_dmi_index": 0.298,
+      "season": "AMJ 2020",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2020-06",
+      "oni_enso_index": -0.18,
+      "roni_index": -0.72,
+      "iod_dmi_index": 0.455,
+      "season": "MJJ 2020",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2020-07",
+      "oni_enso_index": -0.29,
+      "roni_index": -0.76,
+      "iod_dmi_index": 0.319,
+      "season": "JJA 2020",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2020-08",
+      "oni_enso_index": -0.43,
+      "roni_index": -0.85,
+      "iod_dmi_index": -0.183,
+      "season": "JAS 2020",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2020-09",
+      "oni_enso_index": -0.77,
+      "roni_index": -1.16,
+      "iod_dmi_index": -0.189,
+      "season": "ASO 2020",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2020-10",
+      "oni_enso_index": -1.0,
+      "roni_index": -1.37,
+      "iod_dmi_index": 0.074,
+      "season": "SON 2020",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2020-11",
+      "oni_enso_index": -1.11,
+      "roni_index": -1.46,
+      "iod_dmi_index": 0.02,
+      "season": "OND 2020",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2020-12",
+      "oni_enso_index": -1.06,
+      "roni_index": -1.39,
+      "iod_dmi_index": 0.031,
+      "season": "NDJ 2020",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2021-01",
+      "oni_enso_index": -0.99,
+      "roni_index": -1.32,
+      "iod_dmi_index": 0.051,
+      "season": "DJF 2021",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2021-02",
+      "oni_enso_index": -0.85,
+      "roni_index": -1.18,
+      "iod_dmi_index": 0.243,
+      "season": "JFM 2021",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2021-03",
+      "oni_enso_index": -0.74,
+      "roni_index": -1.08,
+      "iod_dmi_index": 0.267,
+      "season": "FMA 2021",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2021-04",
+      "oni_enso_index": -0.56,
+      "roni_index": -0.89,
+      "iod_dmi_index": 0.25,
+      "season": "MAM 2021",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2021-05",
+      "oni_enso_index": -0.4,
+      "roni_index": -0.68,
+      "iod_dmi_index": 0.009,
+      "season": "AMJ 2021",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2021-06",
+      "oni_enso_index": -0.31,
+      "roni_index": -0.57,
+      "iod_dmi_index": -0.002,
+      "season": "MJJ 2021",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2021-07",
+      "oni_enso_index": -0.35,
+      "roni_index": -0.6,
+      "iod_dmi_index": -0.229,
+      "season": "JJA 2021",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2021-08",
+      "oni_enso_index": -0.46,
+      "roni_index": -0.76,
+      "iod_dmi_index": -0.099,
+      "season": "JAS 2021",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2021-09",
+      "oni_enso_index": -0.64,
+      "roni_index": -0.95,
+      "iod_dmi_index": -0.058,
+      "season": "ASO 2021",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2021-10",
+      "oni_enso_index": -0.77,
+      "roni_index": -1.08,
+      "iod_dmi_index": -0.091,
+      "season": "SON 2021",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2021-11",
+      "oni_enso_index": -0.91,
+      "roni_index": -1.24,
+      "iod_dmi_index": 0.069,
+      "season": "OND 2021",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2021-12",
+      "oni_enso_index": -0.83,
+      "roni_index": -1.22,
+      "iod_dmi_index": -0.12,
+      "season": "NDJ 2021",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2022-01",
+      "oni_enso_index": -0.76,
+      "roni_index": -1.18,
+      "iod_dmi_index": -0.056,
+      "season": "DJF 2022",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2022-02",
+      "oni_enso_index": -0.68,
+      "roni_index": -1.13,
+      "iod_dmi_index": -0.082,
+      "season": "JFM 2022",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2022-03",
+      "oni_enso_index": -0.77,
+      "roni_index": -1.19,
+      "iod_dmi_index": -0.093,
+      "season": "FMA 2022",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2022-04",
+      "oni_enso_index": -0.86,
+      "roni_index": -1.26,
+      "iod_dmi_index": -0.068,
+      "season": "MAM 2022",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2022-05",
+      "oni_enso_index": -0.83,
+      "roni_index": -1.17,
+      "iod_dmi_index": -0.122,
+      "season": "AMJ 2022",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2022-06",
+      "oni_enso_index": -0.73,
+      "roni_index": -0.95,
+      "iod_dmi_index": -0.335,
+      "season": "MJJ 2022",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2022-07",
+      "oni_enso_index": -0.7,
+      "roni_index": -0.86,
+      "iod_dmi_index": -0.195,
+      "season": "JJA 2022",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2022-08",
+      "oni_enso_index": -0.78,
+      "roni_index": -0.94,
+      "iod_dmi_index": -0.246,
+      "season": "JAS 2022",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2022-09",
+      "oni_enso_index": -0.87,
+      "roni_index": -1.07,
+      "iod_dmi_index": -0.322,
+      "season": "ASO 2022",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2022-10",
+      "oni_enso_index": -0.89,
+      "roni_index": -1.1,
+      "iod_dmi_index": -0.691,
+      "season": "SON 2022",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2022-11",
+      "oni_enso_index": -0.82,
+      "roni_index": -1.05,
+      "iod_dmi_index": -0.269,
+      "season": "OND 2022",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2022-12",
+      "oni_enso_index": -0.7,
+      "roni_index": -0.99,
+      "iod_dmi_index": -0.091,
+      "season": "NDJ 2022",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2023-01",
+      "oni_enso_index": -0.55,
+      "roni_index": -0.86,
+      "iod_dmi_index": 0.11,
+      "season": "DJF 2023",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2023-02",
+      "oni_enso_index": -0.33,
+      "roni_index": -0.68,
+      "iod_dmi_index": 0.157,
+      "season": "JFM 2023",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2023-03",
+      "oni_enso_index": -0.11,
+      "roni_index": -0.55,
+      "iod_dmi_index": 0.414,
+      "season": "FMA 2023",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2023-04",
+      "oni_enso_index": 0.19,
+      "roni_index": -0.31,
+      "iod_dmi_index": 0.56,
+      "season": "MAM 2023",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2023-05",
+      "oni_enso_index": 0.46,
+      "roni_index": -0.04,
+      "iod_dmi_index": 0.443,
+      "season": "AMJ 2023",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2023-06",
+      "oni_enso_index": 0.73,
+      "roni_index": 0.28,
+      "iod_dmi_index": 0.665,
+      "season": "MJJ 2023",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2023-07",
+      "oni_enso_index": 1.0,
+      "roni_index": 0.54,
+      "iod_dmi_index": 0.498,
+      "season": "JJA 2023",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2023-08",
+      "oni_enso_index": 1.25,
+      "roni_index": 0.79,
+      "iod_dmi_index": 0.826,
+      "season": "JAS 2023",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2023-09",
+      "oni_enso_index": 1.5,
+      "roni_index": 1.04,
+      "iod_dmi_index": 0.946,
+      "season": "ASO 2023",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2023-10",
+      "oni_enso_index": 1.74,
+      "roni_index": 1.3,
+      "iod_dmi_index": 0.804,
+      "season": "SON 2023",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2023-11",
+      "oni_enso_index": 1.9,
+      "roni_index": 1.42,
+      "iod_dmi_index": 0.92,
+      "season": "OND 2023",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2023-12",
+      "oni_enso_index": 1.99,
+      "roni_index": 1.4,
+      "iod_dmi_index": 0.852,
+      "season": "NDJ 2023",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2024-01",
+      "oni_enso_index": 1.84,
+      "roni_index": 1.13,
+      "iod_dmi_index": 0.765,
+      "season": "DJF 2024",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2024-02",
+      "oni_enso_index": 1.53,
+      "roni_index": 0.78,
+      "iod_dmi_index": 0.327,
+      "season": "JFM 2024",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2024-03",
+      "oni_enso_index": 1.18,
+      "roni_index": 0.42,
+      "iod_dmi_index": 0.421,
+      "season": "FMA 2024",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2024-04",
+      "oni_enso_index": 0.77,
+      "roni_index": 0.04,
+      "iod_dmi_index": 0.44,
+      "season": "MAM 2024",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2024-05",
+      "oni_enso_index": 0.43,
+      "roni_index": -0.28,
+      "iod_dmi_index": 0.298,
+      "season": "AMJ 2024",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2024-06",
+      "oni_enso_index": 0.18,
+      "roni_index": -0.45,
+      "iod_dmi_index": 0.197,
+      "season": "MJJ 2024",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2024-07",
+      "oni_enso_index": 0.06,
+      "roni_index": -0.49,
+      "iod_dmi_index": 0.033,
+      "season": "JJA 2024",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2024-08",
+      "oni_enso_index": -0.04,
+      "roni_index": -0.56,
+      "iod_dmi_index": 0.267,
+      "season": "JAS 2024",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2024-09",
+      "oni_enso_index": -0.12,
+      "roni_index": -0.67,
+      "iod_dmi_index": 0.115,
+      "season": "ASO 2024",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2024-10",
+      "oni_enso_index": -0.19,
+      "roni_index": -0.76,
+      "iod_dmi_index": -0.196,
+      "season": "SON 2024",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2024-11",
+      "oni_enso_index": -0.29,
+      "roni_index": -0.88,
+      "iod_dmi_index": -0.382,
+      "season": "OND 2024",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2024-12",
+      "oni_enso_index": -0.43,
+      "roni_index": -1.05,
+      "iod_dmi_index": -0.331,
+      "season": "NDJ 2024",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2025-01",
+      "oni_enso_index": -0.46,
+      "roni_index": -1.1,
+      "iod_dmi_index": -0.196,
+      "season": "DJF 2025",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2025-02",
+      "oni_enso_index": -0.22,
+      "roni_index": -0.85,
+      "iod_dmi_index": 0.017,
+      "season": "JFM 2025",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2025-03",
+      "oni_enso_index": -0.08,
+      "roni_index": -0.66,
+      "iod_dmi_index": 0.058,
+      "season": "FMA 2025",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2025-04",
+      "oni_enso_index": 0.02,
+      "roni_index": -0.5,
+      "iod_dmi_index": 0.149,
+      "season": "MAM 2025",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2025-05",
+      "oni_enso_index": -0.04,
+      "roni_index": -0.48,
+      "iod_dmi_index": 0.107,
+      "season": "AMJ 2025",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2025-06",
+      "oni_enso_index": -0.02,
+      "roni_index": -0.36,
+      "iod_dmi_index": -0.014,
+      "season": "MJJ 2025",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2025-07",
+      "oni_enso_index": -0.11,
+      "roni_index": -0.41,
+      "iod_dmi_index": -0.072,
+      "season": "JJA 2025",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2025-08",
+      "oni_enso_index": -0.26,
+      "roni_index": -0.59,
+      "iod_dmi_index": -0.42,
+      "season": "JAS 2025",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2025-09",
+      "oni_enso_index": -0.43,
+      "roni_index": -0.78,
+      "iod_dmi_index": -0.467,
+      "season": "ASO 2025",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2025-10",
+      "oni_enso_index": -0.57,
+      "roni_index": -0.93,
+      "iod_dmi_index": -0.448,
+      "season": "SON 2025",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2025-11",
+      "oni_enso_index": -0.61,
+      "roni_index": -0.98,
+      "iod_dmi_index": -0.256,
+      "season": "OND 2025",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2025-12",
+      "oni_enso_index": -0.6,
+      "roni_index": -1.04,
+      "iod_dmi_index": -0.017,
+      "season": "NDJ 2025",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2026-01",
+      "oni_enso_index": -0.39,
+      "roni_index": -0.91,
+      "iod_dmi_index": 0.123,
+      "season": "DJF 2026",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2026-02",
+      "oni_enso_index": -0.21,
+      "roni_index": -0.76,
+      "iod_dmi_index": 0.529,
+      "season": "JFM 2026",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2026-03",
+      "oni_enso_index": 0.11,
+      "roni_index": -0.44,
+      "iod_dmi_index": 0.285,
+      "season": "FMA 2026",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2026-04",
+      "oni_enso_index": 0.46,
+      "roni_index": -0.04,
+      "iod_dmi_index": 0.279,
+      "season": "MAM 2026",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2026-05",
+      "oni_enso_index": 0.95,
+      "roni_index": 0.49,
+      "iod_dmi_index": 0.146,
+      "season": "AMJ 2026",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2026-06",
+      "oni_enso_index": 1.39,
+      "roni_index": 0.97,
+      "iod_dmi_index": null,
+      "season": "MJJ 2026",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2026-07",
+      "oni_enso_index": 1.8,
+      "roni_index": 1.36,
+      "iod_dmi_index": null,
+      "season": "JJA 2026",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2026-08",
+      "oni_enso_index": 2.16,
+      "roni_index": 1.69,
+      "iod_dmi_index": null,
+      "season": "JAS 2026",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2026-09",
+      "oni_enso_index": 2.51,
+      "roni_index": 2.01,
+      "iod_dmi_index": null,
+      "season": "ASO 2026",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    },
+    {
+      "period_month": "2026-10",
+      "oni_enso_index": 2.73,
+      "roni_index": 2.15,
+      "iod_dmi_index": null,
+      "season": "SON 2026",
+      "data_classification": "1_VERIFIED_OFFICIAL"
+    }
+  ],
+  "index_values": [
+    {
+      "metric": "ONI",
+      "period": "2018-01",
+      "season": "DJF 2018",
+      "period_end": "2018-02-28",
+      "value": -0.71,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2018-02",
+      "season": "JFM 2018",
+      "period_end": "2018-03-31",
+      "value": -0.67,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2018-03",
+      "season": "FMA 2018",
+      "period_end": "2018-04-30",
+      "value": -0.55,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2018-04",
+      "season": "MAM 2018",
+      "period_end": "2018-05-31",
+      "value": -0.35,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2018-05",
+      "season": "AMJ 2018",
+      "period_end": "2018-06-30",
+      "value": -0.07,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2018-06",
+      "season": "MJJ 2018",
+      "period_end": "2018-07-31",
+      "value": 0.13,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2018-07",
+      "season": "JJA 2018",
+      "period_end": "2018-08-31",
+      "value": 0.2,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2018-08",
+      "season": "JAS 2018",
+      "period_end": "2018-09-30",
+      "value": 0.3,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2018-09",
+      "season": "ASO 2018",
+      "period_end": "2018-10-31",
+      "value": 0.52,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2018-10",
+      "season": "SON 2018",
+      "period_end": "2018-11-30",
+      "value": 0.82,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2018-11",
+      "season": "OND 2018",
+      "period_end": "2018-12-31",
+      "value": 1.04,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2018-12",
+      "season": "NDJ 2018",
+      "period_end": "2019-01-31",
+      "value": 1.05,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2019-01",
+      "season": "DJF 2019",
+      "period_end": "2019-02-28",
+      "value": 0.99,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2019-02",
+      "season": "JFM 2019",
+      "period_end": "2019-03-31",
+      "value": 0.94,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2019-03",
+      "season": "FMA 2019",
+      "period_end": "2019-04-30",
+      "value": 0.87,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2019-04",
+      "season": "MAM 2019",
+      "period_end": "2019-05-31",
+      "value": 0.82,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2019-05",
+      "season": "AMJ 2019",
+      "period_end": "2019-06-30",
+      "value": 0.71,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2019-06",
+      "season": "MJJ 2019",
+      "period_end": "2019-07-31",
+      "value": 0.59,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2019-07",
+      "season": "JJA 2019",
+      "period_end": "2019-08-31",
+      "value": 0.38,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2019-08",
+      "season": "JAS 2019",
+      "period_end": "2019-09-30",
+      "value": 0.2,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2019-09",
+      "season": "ASO 2019",
+      "period_end": "2019-10-31",
+      "value": 0.31,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2019-10",
+      "season": "SON 2019",
+      "period_end": "2019-11-30",
+      "value": 0.51,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2019-11",
+      "season": "OND 2019",
+      "period_end": "2019-12-31",
+      "value": 0.72,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2019-12",
+      "season": "NDJ 2019",
+      "period_end": "2020-01-31",
+      "value": 0.75,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2020-01",
+      "season": "DJF 2020",
+      "period_end": "2020-02-29",
+      "value": 0.71,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2020-02",
+      "season": "JFM 2020",
+      "period_end": "2020-03-31",
+      "value": 0.66,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2020-03",
+      "season": "FMA 2020",
+      "period_end": "2020-04-30",
+      "value": 0.57,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2020-04",
+      "season": "MAM 2020",
+      "period_end": "2020-05-31",
+      "value": 0.33,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2020-05",
+      "season": "AMJ 2020",
+      "period_end": "2020-06-30",
+      "value": 0.04,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2020-06",
+      "season": "MJJ 2020",
+      "period_end": "2020-07-31",
+      "value": -0.18,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2020-07",
+      "season": "JJA 2020",
+      "period_end": "2020-08-31",
+      "value": -0.29,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2020-08",
+      "season": "JAS 2020",
+      "period_end": "2020-09-30",
+      "value": -0.43,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2020-09",
+      "season": "ASO 2020",
+      "period_end": "2020-10-31",
+      "value": -0.77,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2020-10",
+      "season": "SON 2020",
+      "period_end": "2020-11-30",
+      "value": -1.0,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2020-11",
+      "season": "OND 2020",
+      "period_end": "2020-12-31",
+      "value": -1.11,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2020-12",
+      "season": "NDJ 2020",
+      "period_end": "2021-01-31",
+      "value": -1.06,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2021-01",
+      "season": "DJF 2021",
+      "period_end": "2021-02-28",
+      "value": -0.99,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2021-02",
+      "season": "JFM 2021",
+      "period_end": "2021-03-31",
+      "value": -0.85,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2021-03",
+      "season": "FMA 2021",
+      "period_end": "2021-04-30",
+      "value": -0.74,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2021-04",
+      "season": "MAM 2021",
+      "period_end": "2021-05-31",
+      "value": -0.56,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2021-05",
+      "season": "AMJ 2021",
+      "period_end": "2021-06-30",
+      "value": -0.4,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2021-06",
+      "season": "MJJ 2021",
+      "period_end": "2021-07-31",
+      "value": -0.31,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2021-07",
+      "season": "JJA 2021",
+      "period_end": "2021-08-31",
+      "value": -0.35,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2021-08",
+      "season": "JAS 2021",
+      "period_end": "2021-09-30",
+      "value": -0.46,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2021-09",
+      "season": "ASO 2021",
+      "period_end": "2021-10-31",
+      "value": -0.64,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2021-10",
+      "season": "SON 2021",
+      "period_end": "2021-11-30",
+      "value": -0.77,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2021-11",
+      "season": "OND 2021",
+      "period_end": "2021-12-31",
+      "value": -0.91,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2021-12",
+      "season": "NDJ 2021",
+      "period_end": "2022-01-31",
+      "value": -0.83,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2022-01",
+      "season": "DJF 2022",
+      "period_end": "2022-02-28",
+      "value": -0.76,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2022-02",
+      "season": "JFM 2022",
+      "period_end": "2022-03-31",
+      "value": -0.68,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2022-03",
+      "season": "FMA 2022",
+      "period_end": "2022-04-30",
+      "value": -0.77,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2022-04",
+      "season": "MAM 2022",
+      "period_end": "2022-05-31",
+      "value": -0.86,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2022-05",
+      "season": "AMJ 2022",
+      "period_end": "2022-06-30",
+      "value": -0.83,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2022-06",
+      "season": "MJJ 2022",
+      "period_end": "2022-07-31",
+      "value": -0.73,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2022-07",
+      "season": "JJA 2022",
+      "period_end": "2022-08-31",
+      "value": -0.7,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2022-08",
+      "season": "JAS 2022",
+      "period_end": "2022-09-30",
+      "value": -0.78,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2022-09",
+      "season": "ASO 2022",
+      "period_end": "2022-10-31",
+      "value": -0.87,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2022-10",
+      "season": "SON 2022",
+      "period_end": "2022-11-30",
+      "value": -0.89,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2022-11",
+      "season": "OND 2022",
+      "period_end": "2022-12-31",
+      "value": -0.82,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2022-12",
+      "season": "NDJ 2022",
+      "period_end": "2023-01-31",
+      "value": -0.7,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2023-01",
+      "season": "DJF 2023",
+      "period_end": "2023-02-28",
+      "value": -0.55,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2023-02",
+      "season": "JFM 2023",
+      "period_end": "2023-03-31",
+      "value": -0.33,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2023-03",
+      "season": "FMA 2023",
+      "period_end": "2023-04-30",
+      "value": -0.11,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2023-04",
+      "season": "MAM 2023",
+      "period_end": "2023-05-31",
+      "value": 0.19,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2023-05",
+      "season": "AMJ 2023",
+      "period_end": "2023-06-30",
+      "value": 0.46,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2023-06",
+      "season": "MJJ 2023",
+      "period_end": "2023-07-31",
+      "value": 0.73,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2023-07",
+      "season": "JJA 2023",
+      "period_end": "2023-08-31",
+      "value": 1.0,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2023-08",
+      "season": "JAS 2023",
+      "period_end": "2023-09-30",
+      "value": 1.25,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2023-09",
+      "season": "ASO 2023",
+      "period_end": "2023-10-31",
+      "value": 1.5,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2023-10",
+      "season": "SON 2023",
+      "period_end": "2023-11-30",
+      "value": 1.74,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2023-11",
+      "season": "OND 2023",
+      "period_end": "2023-12-31",
+      "value": 1.9,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2023-12",
+      "season": "NDJ 2023",
+      "period_end": "2024-01-31",
+      "value": 1.99,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2024-01",
+      "season": "DJF 2024",
+      "period_end": "2024-02-29",
+      "value": 1.84,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2024-02",
+      "season": "JFM 2024",
+      "period_end": "2024-03-31",
+      "value": 1.53,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2024-03",
+      "season": "FMA 2024",
+      "period_end": "2024-04-30",
+      "value": 1.18,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2024-04",
+      "season": "MAM 2024",
+      "period_end": "2024-05-31",
+      "value": 0.77,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2024-05",
+      "season": "AMJ 2024",
+      "period_end": "2024-06-30",
+      "value": 0.43,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2024-06",
+      "season": "MJJ 2024",
+      "period_end": "2024-07-31",
+      "value": 0.18,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2024-07",
+      "season": "JJA 2024",
+      "period_end": "2024-08-31",
+      "value": 0.06,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2024-08",
+      "season": "JAS 2024",
+      "period_end": "2024-09-30",
+      "value": -0.04,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2024-09",
+      "season": "ASO 2024",
+      "period_end": "2024-10-31",
+      "value": -0.12,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2024-10",
+      "season": "SON 2024",
+      "period_end": "2024-11-30",
+      "value": -0.19,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2024-11",
+      "season": "OND 2024",
+      "period_end": "2024-12-31",
+      "value": -0.29,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2024-12",
+      "season": "NDJ 2024",
+      "period_end": "2025-01-31",
+      "value": -0.43,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2025-01",
+      "season": "DJF 2025",
+      "period_end": "2025-02-28",
+      "value": -0.46,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2025-02",
+      "season": "JFM 2025",
+      "period_end": "2025-03-31",
+      "value": -0.22,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2025-03",
+      "season": "FMA 2025",
+      "period_end": "2025-04-30",
+      "value": -0.08,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2025-04",
+      "season": "MAM 2025",
+      "period_end": "2025-05-31",
+      "value": 0.02,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2025-05",
+      "season": "AMJ 2025",
+      "period_end": "2025-06-30",
+      "value": -0.04,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2025-06",
+      "season": "MJJ 2025",
+      "period_end": "2025-07-31",
+      "value": -0.02,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2025-07",
+      "season": "JJA 2025",
+      "period_end": "2025-08-31",
+      "value": -0.11,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2025-08",
+      "season": "JAS 2025",
+      "period_end": "2025-09-30",
+      "value": -0.26,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2025-09",
+      "season": "ASO 2025",
+      "period_end": "2025-10-31",
+      "value": -0.43,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2025-10",
+      "season": "SON 2025",
+      "period_end": "2025-11-30",
+      "value": -0.57,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2025-11",
+      "season": "OND 2025",
+      "period_end": "2025-12-31",
+      "value": -0.61,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2025-12",
+      "season": "NDJ 2025",
+      "period_end": "2026-01-31",
+      "value": -0.6,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2026-01",
+      "season": "DJF 2026",
+      "period_end": "2026-02-28",
+      "value": -0.39,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2026-02",
+      "season": "JFM 2026",
+      "period_end": "2026-03-31",
+      "value": -0.21,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2026-03",
+      "season": "FMA 2026",
+      "period_end": "2026-04-30",
+      "value": 0.11,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2026-04",
+      "season": "MAM 2026",
+      "period_end": "2026-05-31",
+      "value": 0.46,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2026-05",
+      "season": "AMJ 2026",
+      "period_end": "2026-06-30",
+      "value": 0.95,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2026-06",
+      "season": "MJJ 2026",
+      "period_end": "2026-07-31",
+      "value": 1.39,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2026-07",
+      "season": "JJA 2026",
+      "period_end": "2026-08-31",
+      "value": 1.8,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2026-08",
+      "season": "JAS 2026",
+      "period_end": "2026-09-30",
+      "value": 2.16,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2026-09",
+      "season": "ASO 2026",
+      "period_end": "2026-10-31",
+      "value": 2.51,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "ONI",
+      "period": "2026-10",
+      "season": "SON 2026",
+      "period_end": "2026-11-30",
+      "value": 2.73,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "source_sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    {
+      "metric": "RONI",
+      "period": "2018-01",
+      "season": "DJF 2018",
+      "period_end": "2018-02-28",
+      "value": -1.08,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2018-02",
+      "season": "JFM 2018",
+      "period_end": "2018-03-31",
+      "value": -1.04,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2018-03",
+      "season": "FMA 2018",
+      "period_end": "2018-04-30",
+      "value": -0.9,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2018-04",
+      "season": "MAM 2018",
+      "period_end": "2018-05-31",
+      "value": -0.69,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2018-05",
+      "season": "AMJ 2018",
+      "period_end": "2018-06-30",
+      "value": -0.33,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2018-06",
+      "season": "MJJ 2018",
+      "period_end": "2018-07-31",
+      "value": -0.02,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2018-07",
+      "season": "JJA 2018",
+      "period_end": "2018-08-31",
+      "value": 0.08,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2018-08",
+      "season": "JAS 2018",
+      "period_end": "2018-09-30",
+      "value": 0.16,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2018-09",
+      "season": "ASO 2018",
+      "period_end": "2018-10-31",
+      "value": 0.35,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2018-10",
+      "season": "SON 2018",
+      "period_end": "2018-11-30",
+      "value": 0.62,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2018-11",
+      "season": "OND 2018",
+      "period_end": "2018-12-31",
+      "value": 0.82,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2018-12",
+      "season": "NDJ 2018",
+      "period_end": "2019-01-31",
+      "value": 0.78,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2019-01",
+      "season": "DJF 2019",
+      "period_end": "2019-02-28",
+      "value": 0.68,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2019-02",
+      "season": "JFM 2019",
+      "period_end": "2019-03-31",
+      "value": 0.64,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2019-03",
+      "season": "FMA 2019",
+      "period_end": "2019-04-30",
+      "value": 0.57,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2019-04",
+      "season": "MAM 2019",
+      "period_end": "2019-05-31",
+      "value": 0.53,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2019-05",
+      "season": "AMJ 2019",
+      "period_end": "2019-06-30",
+      "value": 0.37,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2019-06",
+      "season": "MJJ 2019",
+      "period_end": "2019-07-31",
+      "value": 0.24,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2019-07",
+      "season": "JJA 2019",
+      "period_end": "2019-08-31",
+      "value": 0.04,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2019-08",
+      "season": "JAS 2019",
+      "period_end": "2019-09-30",
+      "value": -0.12,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2019-09",
+      "season": "ASO 2019",
+      "period_end": "2019-10-31",
+      "value": -0.01,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2019-10",
+      "season": "SON 2019",
+      "period_end": "2019-11-30",
+      "value": 0.15,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2019-11",
+      "season": "OND 2019",
+      "period_end": "2019-12-31",
+      "value": 0.29,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2019-12",
+      "season": "NDJ 2019",
+      "period_end": "2020-01-31",
+      "value": 0.22,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2020-01",
+      "season": "DJF 2020",
+      "period_end": "2020-02-29",
+      "value": 0.14,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2020-02",
+      "season": "JFM 2020",
+      "period_end": "2020-03-31",
+      "value": 0.1,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2020-03",
+      "season": "FMA 2020",
+      "period_end": "2020-04-30",
+      "value": 0.02,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2020-04",
+      "season": "MAM 2020",
+      "period_end": "2020-05-31",
+      "value": -0.25,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2020-05",
+      "season": "AMJ 2020",
+      "period_end": "2020-06-30",
+      "value": -0.55,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2020-06",
+      "season": "MJJ 2020",
+      "period_end": "2020-07-31",
+      "value": -0.72,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2020-07",
+      "season": "JJA 2020",
+      "period_end": "2020-08-31",
+      "value": -0.76,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2020-08",
+      "season": "JAS 2020",
+      "period_end": "2020-09-30",
+      "value": -0.85,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2020-09",
+      "season": "ASO 2020",
+      "period_end": "2020-10-31",
+      "value": -1.16,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2020-10",
+      "season": "SON 2020",
+      "period_end": "2020-11-30",
+      "value": -1.37,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2020-11",
+      "season": "OND 2020",
+      "period_end": "2020-12-31",
+      "value": -1.46,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2020-12",
+      "season": "NDJ 2020",
+      "period_end": "2021-01-31",
+      "value": -1.39,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2021-01",
+      "season": "DJF 2021",
+      "period_end": "2021-02-28",
+      "value": -1.32,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2021-02",
+      "season": "JFM 2021",
+      "period_end": "2021-03-31",
+      "value": -1.18,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2021-03",
+      "season": "FMA 2021",
+      "period_end": "2021-04-30",
+      "value": -1.08,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2021-04",
+      "season": "MAM 2021",
+      "period_end": "2021-05-31",
+      "value": -0.89,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2021-05",
+      "season": "AMJ 2021",
+      "period_end": "2021-06-30",
+      "value": -0.68,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2021-06",
+      "season": "MJJ 2021",
+      "period_end": "2021-07-31",
+      "value": -0.57,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2021-07",
+      "season": "JJA 2021",
+      "period_end": "2021-08-31",
+      "value": -0.6,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2021-08",
+      "season": "JAS 2021",
+      "period_end": "2021-09-30",
+      "value": -0.76,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2021-09",
+      "season": "ASO 2021",
+      "period_end": "2021-10-31",
+      "value": -0.95,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2021-10",
+      "season": "SON 2021",
+      "period_end": "2021-11-30",
+      "value": -1.08,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2021-11",
+      "season": "OND 2021",
+      "period_end": "2021-12-31",
+      "value": -1.24,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2021-12",
+      "season": "NDJ 2021",
+      "period_end": "2022-01-31",
+      "value": -1.22,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2022-01",
+      "season": "DJF 2022",
+      "period_end": "2022-02-28",
+      "value": -1.18,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2022-02",
+      "season": "JFM 2022",
+      "period_end": "2022-03-31",
+      "value": -1.13,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2022-03",
+      "season": "FMA 2022",
+      "period_end": "2022-04-30",
+      "value": -1.19,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2022-04",
+      "season": "MAM 2022",
+      "period_end": "2022-05-31",
+      "value": -1.26,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2022-05",
+      "season": "AMJ 2022",
+      "period_end": "2022-06-30",
+      "value": -1.17,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2022-06",
+      "season": "MJJ 2022",
+      "period_end": "2022-07-31",
+      "value": -0.95,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2022-07",
+      "season": "JJA 2022",
+      "period_end": "2022-08-31",
+      "value": -0.86,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2022-08",
+      "season": "JAS 2022",
+      "period_end": "2022-09-30",
+      "value": -0.94,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2022-09",
+      "season": "ASO 2022",
+      "period_end": "2022-10-31",
+      "value": -1.07,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2022-10",
+      "season": "SON 2022",
+      "period_end": "2022-11-30",
+      "value": -1.1,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2022-11",
+      "season": "OND 2022",
+      "period_end": "2022-12-31",
+      "value": -1.05,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2022-12",
+      "season": "NDJ 2022",
+      "period_end": "2023-01-31",
+      "value": -0.99,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2023-01",
+      "season": "DJF 2023",
+      "period_end": "2023-02-28",
+      "value": -0.86,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2023-02",
+      "season": "JFM 2023",
+      "period_end": "2023-03-31",
+      "value": -0.68,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2023-03",
+      "season": "FMA 2023",
+      "period_end": "2023-04-30",
+      "value": -0.55,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2023-04",
+      "season": "MAM 2023",
+      "period_end": "2023-05-31",
+      "value": -0.31,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2023-05",
+      "season": "AMJ 2023",
+      "period_end": "2023-06-30",
+      "value": -0.04,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2023-06",
+      "season": "MJJ 2023",
+      "period_end": "2023-07-31",
+      "value": 0.28,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2023-07",
+      "season": "JJA 2023",
+      "period_end": "2023-08-31",
+      "value": 0.54,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2023-08",
+      "season": "JAS 2023",
+      "period_end": "2023-09-30",
+      "value": 0.79,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2023-09",
+      "season": "ASO 2023",
+      "period_end": "2023-10-31",
+      "value": 1.04,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2023-10",
+      "season": "SON 2023",
+      "period_end": "2023-11-30",
+      "value": 1.3,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2023-11",
+      "season": "OND 2023",
+      "period_end": "2023-12-31",
+      "value": 1.42,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2023-12",
+      "season": "NDJ 2023",
+      "period_end": "2024-01-31",
+      "value": 1.4,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2024-01",
+      "season": "DJF 2024",
+      "period_end": "2024-02-29",
+      "value": 1.13,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2024-02",
+      "season": "JFM 2024",
+      "period_end": "2024-03-31",
+      "value": 0.78,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2024-03",
+      "season": "FMA 2024",
+      "period_end": "2024-04-30",
+      "value": 0.42,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2024-04",
+      "season": "MAM 2024",
+      "period_end": "2024-05-31",
+      "value": 0.04,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2024-05",
+      "season": "AMJ 2024",
+      "period_end": "2024-06-30",
+      "value": -0.28,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2024-06",
+      "season": "MJJ 2024",
+      "period_end": "2024-07-31",
+      "value": -0.45,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2024-07",
+      "season": "JJA 2024",
+      "period_end": "2024-08-31",
+      "value": -0.49,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2024-08",
+      "season": "JAS 2024",
+      "period_end": "2024-09-30",
+      "value": -0.56,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2024-09",
+      "season": "ASO 2024",
+      "period_end": "2024-10-31",
+      "value": -0.67,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2024-10",
+      "season": "SON 2024",
+      "period_end": "2024-11-30",
+      "value": -0.76,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2024-11",
+      "season": "OND 2024",
+      "period_end": "2024-12-31",
+      "value": -0.88,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2024-12",
+      "season": "NDJ 2024",
+      "period_end": "2025-01-31",
+      "value": -1.05,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2025-01",
+      "season": "DJF 2025",
+      "period_end": "2025-02-28",
+      "value": -1.1,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2025-02",
+      "season": "JFM 2025",
+      "period_end": "2025-03-31",
+      "value": -0.85,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2025-03",
+      "season": "FMA 2025",
+      "period_end": "2025-04-30",
+      "value": -0.66,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2025-04",
+      "season": "MAM 2025",
+      "period_end": "2025-05-31",
+      "value": -0.5,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2025-05",
+      "season": "AMJ 2025",
+      "period_end": "2025-06-30",
+      "value": -0.48,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2025-06",
+      "season": "MJJ 2025",
+      "period_end": "2025-07-31",
+      "value": -0.36,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2025-07",
+      "season": "JJA 2025",
+      "period_end": "2025-08-31",
+      "value": -0.41,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2025-08",
+      "season": "JAS 2025",
+      "period_end": "2025-09-30",
+      "value": -0.59,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2025-09",
+      "season": "ASO 2025",
+      "period_end": "2025-10-31",
+      "value": -0.78,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2025-10",
+      "season": "SON 2025",
+      "period_end": "2025-11-30",
+      "value": -0.93,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2025-11",
+      "season": "OND 2025",
+      "period_end": "2025-12-31",
+      "value": -0.98,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2025-12",
+      "season": "NDJ 2025",
+      "period_end": "2026-01-31",
+      "value": -1.04,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2026-01",
+      "season": "DJF 2026",
+      "period_end": "2026-02-28",
+      "value": -0.91,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2026-02",
+      "season": "JFM 2026",
+      "period_end": "2026-03-31",
+      "value": -0.76,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2026-03",
+      "season": "FMA 2026",
+      "period_end": "2026-04-30",
+      "value": -0.44,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2026-04",
+      "season": "MAM 2026",
+      "period_end": "2026-05-31",
+      "value": -0.04,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2026-05",
+      "season": "AMJ 2026",
+      "period_end": "2026-06-30",
+      "value": 0.49,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2026-06",
+      "season": "MJJ 2026",
+      "period_end": "2026-07-31",
+      "value": 0.97,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2026-07",
+      "season": "JJA 2026",
+      "period_end": "2026-08-31",
+      "value": 1.36,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2026-08",
+      "season": "JAS 2026",
+      "period_end": "2026-09-30",
+      "value": 1.69,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2026-09",
+      "season": "ASO 2026",
+      "period_end": "2026-10-31",
+      "value": 2.01,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "RONI",
+      "period": "2026-10",
+      "season": "SON 2026",
+      "period_end": "2026-11-30",
+      "value": 2.15,
+      "aggregation": "3-month seasonal mean",
+      "units": "°C",
+      "source_url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "source_sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    {
+      "metric": "DMI",
+      "period": "2018-01",
+      "period_end": "2018-01-31",
+      "value": -0.2,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2018-02",
+      "period_end": "2018-02-28",
+      "value": 0.216,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2018-03",
+      "period_end": "2018-03-31",
+      "value": -0.12,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2018-04",
+      "period_end": "2018-04-30",
+      "value": -0.083,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2018-05",
+      "period_end": "2018-05-31",
+      "value": 0.122,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2018-06",
+      "period_end": "2018-06-30",
+      "value": 0.155,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2018-07",
+      "period_end": "2018-07-31",
+      "value": 0.053,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2018-08",
+      "period_end": "2018-08-31",
+      "value": 0.121,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2018-09",
+      "period_end": "2018-09-30",
+      "value": 0.604,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2018-10",
+      "period_end": "2018-10-31",
+      "value": 0.684,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2018-11",
+      "period_end": "2018-11-30",
+      "value": 0.5,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2018-12",
+      "period_end": "2018-12-31",
+      "value": 0.309,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2019-01",
+      "period_end": "2019-01-31",
+      "value": 0.387,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2019-02",
+      "period_end": "2019-02-28",
+      "value": 0.416,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2019-03",
+      "period_end": "2019-03-31",
+      "value": 0.225,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2019-04",
+      "period_end": "2019-04-30",
+      "value": 0.258,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2019-05",
+      "period_end": "2019-05-31",
+      "value": 0.54,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2019-06",
+      "period_end": "2019-06-30",
+      "value": 0.605,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2019-07",
+      "period_end": "2019-07-31",
+      "value": 0.597,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2019-08",
+      "period_end": "2019-08-31",
+      "value": 0.436,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2019-09",
+      "period_end": "2019-09-30",
+      "value": 0.892,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2019-10",
+      "period_end": "2019-10-31",
+      "value": 0.964,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2019-11",
+      "period_end": "2019-11-30",
+      "value": 0.835,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2019-12",
+      "period_end": "2019-12-31",
+      "value": 0.243,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2020-01",
+      "period_end": "2020-01-31",
+      "value": 0.173,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2020-02",
+      "period_end": "2020-02-29",
+      "value": 0.054,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2020-03",
+      "period_end": "2020-03-31",
+      "value": 0.019,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2020-04",
+      "period_end": "2020-04-30",
+      "value": -0.011,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2020-05",
+      "period_end": "2020-05-31",
+      "value": 0.298,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2020-06",
+      "period_end": "2020-06-30",
+      "value": 0.455,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2020-07",
+      "period_end": "2020-07-31",
+      "value": 0.319,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2020-08",
+      "period_end": "2020-08-31",
+      "value": -0.183,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2020-09",
+      "period_end": "2020-09-30",
+      "value": -0.189,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2020-10",
+      "period_end": "2020-10-31",
+      "value": 0.074,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2020-11",
+      "period_end": "2020-11-30",
+      "value": 0.02,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2020-12",
+      "period_end": "2020-12-31",
+      "value": 0.031,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2021-01",
+      "period_end": "2021-01-31",
+      "value": 0.051,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2021-02",
+      "period_end": "2021-02-28",
+      "value": 0.243,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2021-03",
+      "period_end": "2021-03-31",
+      "value": 0.267,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2021-04",
+      "period_end": "2021-04-30",
+      "value": 0.25,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2021-05",
+      "period_end": "2021-05-31",
+      "value": 0.009,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2021-06",
+      "period_end": "2021-06-30",
+      "value": -0.002,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2021-07",
+      "period_end": "2021-07-31",
+      "value": -0.229,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2021-08",
+      "period_end": "2021-08-31",
+      "value": -0.099,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2021-09",
+      "period_end": "2021-09-30",
+      "value": -0.058,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2021-10",
+      "period_end": "2021-10-31",
+      "value": -0.091,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2021-11",
+      "period_end": "2021-11-30",
+      "value": 0.069,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2021-12",
+      "period_end": "2021-12-31",
+      "value": -0.12,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2022-01",
+      "period_end": "2022-01-31",
+      "value": -0.056,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2022-02",
+      "period_end": "2022-02-28",
+      "value": -0.082,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2022-03",
+      "period_end": "2022-03-31",
+      "value": -0.093,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2022-04",
+      "period_end": "2022-04-30",
+      "value": -0.068,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2022-05",
+      "period_end": "2022-05-31",
+      "value": -0.122,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2022-06",
+      "period_end": "2022-06-30",
+      "value": -0.335,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2022-07",
+      "period_end": "2022-07-31",
+      "value": -0.195,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2022-08",
+      "period_end": "2022-08-31",
+      "value": -0.246,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2022-09",
+      "period_end": "2022-09-30",
+      "value": -0.322,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2022-10",
+      "period_end": "2022-10-31",
+      "value": -0.691,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2022-11",
+      "period_end": "2022-11-30",
+      "value": -0.269,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2022-12",
+      "period_end": "2022-12-31",
+      "value": -0.091,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2023-01",
+      "period_end": "2023-01-31",
+      "value": 0.11,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2023-02",
+      "period_end": "2023-02-28",
+      "value": 0.157,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2023-03",
+      "period_end": "2023-03-31",
+      "value": 0.414,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2023-04",
+      "period_end": "2023-04-30",
+      "value": 0.56,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2023-05",
+      "period_end": "2023-05-31",
+      "value": 0.443,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2023-06",
+      "period_end": "2023-06-30",
+      "value": 0.665,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2023-07",
+      "period_end": "2023-07-31",
+      "value": 0.498,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2023-08",
+      "period_end": "2023-08-31",
+      "value": 0.826,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2023-09",
+      "period_end": "2023-09-30",
+      "value": 0.946,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2023-10",
+      "period_end": "2023-10-31",
+      "value": 0.804,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2023-11",
+      "period_end": "2023-11-30",
+      "value": 0.92,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2023-12",
+      "period_end": "2023-12-31",
+      "value": 0.852,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2024-01",
+      "period_end": "2024-01-31",
+      "value": 0.765,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2024-02",
+      "period_end": "2024-02-29",
+      "value": 0.327,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2024-03",
+      "period_end": "2024-03-31",
+      "value": 0.421,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2024-04",
+      "period_end": "2024-04-30",
+      "value": 0.44,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2024-05",
+      "period_end": "2024-05-31",
+      "value": 0.298,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2024-06",
+      "period_end": "2024-06-30",
+      "value": 0.197,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2024-07",
+      "period_end": "2024-07-31",
+      "value": 0.033,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2024-08",
+      "period_end": "2024-08-31",
+      "value": 0.267,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2024-09",
+      "period_end": "2024-09-30",
+      "value": 0.115,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2024-10",
+      "period_end": "2024-10-31",
+      "value": -0.196,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2024-11",
+      "period_end": "2024-11-30",
+      "value": -0.382,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2024-12",
+      "period_end": "2024-12-31",
+      "value": -0.331,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2025-01",
+      "period_end": "2025-01-31",
+      "value": -0.196,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2025-02",
+      "period_end": "2025-02-28",
+      "value": 0.017,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2025-03",
+      "period_end": "2025-03-31",
+      "value": 0.058,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2025-04",
+      "period_end": "2025-04-30",
+      "value": 0.149,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2025-05",
+      "period_end": "2025-05-31",
+      "value": 0.107,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2025-06",
+      "period_end": "2025-06-30",
+      "value": -0.014,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2025-07",
+      "period_end": "2025-07-31",
+      "value": -0.072,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2025-08",
+      "period_end": "2025-08-31",
+      "value": -0.42,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2025-09",
+      "period_end": "2025-09-30",
+      "value": -0.467,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2025-10",
+      "period_end": "2025-10-31",
+      "value": -0.448,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2025-11",
+      "period_end": "2025-11-30",
+      "value": -0.256,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2025-12",
+      "period_end": "2025-12-31",
+      "value": -0.017,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2026-01",
+      "period_end": "2026-01-31",
+      "value": 0.123,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2026-02",
+      "period_end": "2026-02-28",
+      "value": 0.529,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2026-03",
+      "period_end": "2026-03-31",
+      "value": 0.285,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2026-04",
+      "period_end": "2026-04-30",
+      "value": 0.279,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "period": "2026-05",
+      "period_end": "2026-05-31",
+      "value": 0.146,
+      "units": "°C",
+      "aggregation": "monthly mean",
+      "source_url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "source_sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    {
+      "metric": "DMI",
+      "value": 0.44,
+      "period": "2026-12-06",
+      "period_end": "2026-12-06",
+      "units": "°C",
+      "aggregation": "weekly mean",
+      "source_url": "https://www.bom.gov.au/climate/enso/",
+      "source_sha256": "a079446e239b7e3987d63a00245ef285c1956e0b5faf7a32be571f98a16be7e0"
+    },
+    {
+      "metric": "SOI",
+      "value": -8.9,
+      "period": "2026-12-06",
+      "period_end": "2026-12-06",
+      "units": "Troup SOI",
+      "aggregation": "30-day mean",
+      "source_url": "https://www.bom.gov.au/climate/enso/",
+      "source_sha256": "a079446e239b7e3987d63a00245ef285c1956e0b5faf7a32be571f98a16be7e0"
+    }
+  ],
+  "regional_weather": [
+    {
+      "name": "Korba-Bilaspur Basin",
+      "state": "Chhattisgarh",
+      "lat": 22.15,
+      "lon": 82.45,
+      "period": "2026-11",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "rainfall_mm": 36.2,
+      "temperature_c": 22.25,
+      "rainfall_anomaly_sigma": 1.486,
+      "temperature_anomaly_c": -0.566,
+      "flood_exposure_idx": 0.322,
+      "heatwave_exposure_idx": 0.0,
+      "cyclone_port_exposure_idx": null,
+      "baseline_years": 30,
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.15&longitude=82.45&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "source": "Open-Meteo / Copernicus ERA5 reanalysis; 1991–2020 same-calendar-month baseline",
+      "data_classification": "3_DERIVED_ANALYTICAL",
+      "methodology": "Flood proxy = max daily rainfall / 100 mm, capped at 1. Heat proxy = fraction of days with maximum >=40 °C. Cyclone exposure unavailable; no cyclone warning inferred."
+    },
+    {
+      "name": "Nagpur-Wardha-Chandrapur",
+      "state": "Maharashtra",
+      "lat": 20.65,
+      "lon": 79.12,
+      "period": "2026-11",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "rainfall_mm": 4.4,
+      "temperature_c": 24.08,
+      "rainfall_anomaly_sigma": -0.383,
+      "temperature_anomaly_c": 0.178,
+      "flood_exposure_idx": 0.04,
+      "heatwave_exposure_idx": 0.0,
+      "cyclone_port_exposure_idx": null,
+      "baseline_years": 30,
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=20.65&longitude=79.12&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "source": "Open-Meteo / Copernicus ERA5 reanalysis; 1991–2020 same-calendar-month baseline",
+      "data_classification": "3_DERIVED_ANALYTICAL",
+      "methodology": "Flood proxy = max daily rainfall / 100 mm, capped at 1. Heat proxy = fraction of days with maximum >=40 °C. Cyclone exposure unavailable; no cyclone warning inferred."
+    },
+    {
+      "name": "Satpura Ghat-Itarsi",
+      "state": "Madhya Pradesh",
+      "lat": 22.25,
+      "lon": 77.82,
+      "period": "2026-11",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "rainfall_mm": 0.1,
+      "temperature_c": 22.08,
+      "rainfall_anomaly_sigma": -0.565,
+      "temperature_anomaly_c": -0.019,
+      "flood_exposure_idx": 0.001,
+      "heatwave_exposure_idx": 0.0,
+      "cyclone_port_exposure_idx": null,
+      "baseline_years": 30,
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.25&longitude=77.82&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "source": "Open-Meteo / Copernicus ERA5 reanalysis; 1991–2020 same-calendar-month baseline",
+      "data_classification": "3_DERIVED_ANALYTICAL",
+      "methodology": "Flood proxy = max daily rainfall / 100 mm, capped at 1. Heat proxy = fraction of days with maximum >=40 °C. Cyclone exposure unavailable; no cyclone warning inferred."
+    },
+    {
+      "name": "Singrauli-Son Basin",
+      "state": "Madhya Pradesh",
+      "lat": 24.15,
+      "lon": 82.68,
+      "period": "2026-11",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "rainfall_mm": 27.1,
+      "temperature_c": 20.88,
+      "rainfall_anomaly_sigma": 0.721,
+      "temperature_anomaly_c": 0.301,
+      "flood_exposure_idx": 0.23,
+      "heatwave_exposure_idx": 0.0,
+      "cyclone_port_exposure_idx": null,
+      "baseline_years": 30,
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.15&longitude=82.68&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "source": "Open-Meteo / Copernicus ERA5 reanalysis; 1991–2020 same-calendar-month baseline",
+      "data_classification": "3_DERIVED_ANALYTICAL",
+      "methodology": "Flood proxy = max daily rainfall / 100 mm, capped at 1. Heat proxy = fraction of days with maximum >=40 °C. Cyclone exposure unavailable; no cyclone warning inferred."
+    },
+    {
+      "name": "Talcher-Paradip Coast",
+      "state": "Odisha",
+      "lat": 20.6,
+      "lon": 85.95,
+      "period": "2026-11",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "rainfall_mm": 74.6,
+      "temperature_c": 25.22,
+      "rainfall_anomaly_sigma": 1.244,
+      "temperature_anomaly_c": 1.086,
+      "flood_exposure_idx": 0.301,
+      "heatwave_exposure_idx": 0.0,
+      "cyclone_port_exposure_idx": null,
+      "baseline_years": 30,
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=20.6&longitude=85.95&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "source": "Open-Meteo / Copernicus ERA5 reanalysis; 1991–2020 same-calendar-month baseline",
+      "data_classification": "3_DERIVED_ANALYTICAL",
+      "methodology": "Flood proxy = max daily rainfall / 100 mm, capped at 1. Heat proxy = fraction of days with maximum >=40 °C. Cyclone exposure unavailable; no cyclone warning inferred."
+    },
+    {
+      "name": "Godavari-Ramagundam",
+      "state": "Telangana",
+      "lat": 18.85,
+      "lon": 79.48,
+      "period": "2026-11",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "rainfall_mm": 2.1,
+      "temperature_c": 26.49,
+      "rainfall_anomaly_sigma": -0.718,
+      "temperature_anomaly_c": 1.45,
+      "flood_exposure_idx": 0.005,
+      "heatwave_exposure_idx": 0.0,
+      "cyclone_port_exposure_idx": null,
+      "baseline_years": 30,
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.85&longitude=79.48&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "source": "Open-Meteo / Copernicus ERA5 reanalysis; 1991–2020 same-calendar-month baseline",
+      "data_classification": "3_DERIVED_ANALYTICAL",
+      "methodology": "Flood proxy = max daily rainfall / 100 mm, capped at 1. Heat proxy = fraction of days with maximum >=40 °C. Cyclone exposure unavailable; no cyclone warning inferred."
+    },
+    {
+      "name": "Kutch-Mundra Coast",
+      "state": "Gujarat",
+      "lat": 22.78,
+      "lon": 69.65,
+      "period": "2026-11",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "rainfall_mm": 0.0,
+      "temperature_c": 27.58,
+      "rainfall_anomaly_sigma": -0.246,
+      "temperature_anomaly_c": 1.102,
+      "flood_exposure_idx": 0,
+      "heatwave_exposure_idx": 0.0,
+      "cyclone_port_exposure_idx": null,
+      "baseline_years": 30,
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.78&longitude=69.65&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "source": "Open-Meteo / Copernicus ERA5 reanalysis; 1991–2020 same-calendar-month baseline",
+      "data_classification": "3_DERIVED_ANALYTICAL",
+      "methodology": "Flood proxy = max daily rainfall / 100 mm, capped at 1. Heat proxy = fraction of days with maximum >=40 °C. Cyclone exposure unavailable; no cyclone warning inferred."
+    },
+    {
+      "name": "Nellore-Krishnapatnam Coast",
+      "state": "Andhra Pradesh",
+      "lat": 14.28,
+      "lon": 80.12,
+      "period": "2026-11",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "rainfall_mm": 131.0,
+      "temperature_c": 27.07,
+      "rainfall_anomaly_sigma": -0.407,
+      "temperature_anomaly_c": 0.714,
+      "flood_exposure_idx": 0.553,
+      "heatwave_exposure_idx": 0.0,
+      "cyclone_port_exposure_idx": null,
+      "baseline_years": 30,
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=14.28&longitude=80.12&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "source": "Open-Meteo / Copernicus ERA5 reanalysis; 1991–2020 same-calendar-month baseline",
+      "data_classification": "3_DERIVED_ANALYTICAL",
+      "methodology": "Flood proxy = max daily rainfall / 100 mm, capped at 1. Heat proxy = fraction of days with maximum >=40 °C. Cyclone exposure unavailable; no cyclone warning inferred."
+    },
+    {
+      "name": "Dhanbad-Bokaro Belt",
+      "state": "Jharkhand",
+      "lat": 23.76,
+      "lon": 86.18,
+      "period": "2026-11",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-30",
+      "rainfall_mm": 60.0,
+      "temperature_c": 22.64,
+      "rainfall_anomaly_sigma": 2.832,
+      "temperature_anomaly_c": 0.833,
+      "flood_exposure_idx": 0.481,
+      "heatwave_exposure_idx": 0.0,
+      "cyclone_port_exposure_idx": null,
+      "baseline_years": 30,
+      "source_url": "https://archive-api.open-meteo.com/v1/archive?latitude=23.76&longitude=86.18&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "source": "Open-Meteo / Copernicus ERA5 reanalysis; 1991–2020 same-calendar-month baseline",
+      "data_classification": "3_DERIVED_ANALYTICAL",
+      "methodology": "Flood proxy = max daily rainfall / 100 mm, capped at 1. Heat proxy = fraction of days with maximum >=40 °C. Cyclone exposure unavailable; no cyclone warning inferred."
+    }
+  ],
+  "sources": {
+    "oni.txt": {
+      "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+      "sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+    },
+    "roni.txt": {
+      "url": "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt",
+      "sha256": "76abd371c18128cdb89e3fd2111ab112d76b0272d0b02209d1afae39769de61c"
+    },
+    "dmi.txt": {
+      "url": "https://psl.noaa.gov/gcos_wgsp/Timeseries/Data/dmi.had.long.data",
+      "sha256": "42c1000e221addacac4451b8b9ddfbc5ee732b99ee69b0be5105e69ebe881e05"
+    },
+    "advisory.html": {
+      "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+      "sha256": "f8973fb712b9abda5afbc9726e67881933d3f81cfbc91949652af508173dcf91"
+    },
+    "bom.html": {
+      "url": "https://www.bom.gov.au/climate/enso/",
+      "sha256": "a079446e239b7e3987d63a00245ef285c1956e0b5faf7a32be571f98a16be7e0"
+    },
+    "region-0-baseline.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.15&longitude=82.45&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-0-baseline.json",
+      "sha256": "cdc553a7db82b390cc027abd774e11b3938370ee10206701bbaed3fb02213db3"
+    },
+    "region-0-2026-11.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.15&longitude=82.45&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-0-2026-11.json",
+      "sha256": "6f5f32b5c3c4cbcba27b0e0e1f263734846e0c078dc694fa2510b01aa0747bd3"
+    },
+    "region-1-baseline.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=20.65&longitude=79.12&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-1-baseline.json",
+      "sha256": "286dfd0d0fe8515e10daa66705fa1842837481afaf0efe53ba3190fb7314aa76"
+    },
+    "region-1-2026-11.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=20.65&longitude=79.12&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-1-2026-11.json",
+      "sha256": "706c2dd5f61812f07aed400e190ffb37df41d9d8dccb3593cce8ae02c4b9ab90"
+    },
+    "region-2-baseline.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.25&longitude=77.82&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-2-baseline.json",
+      "sha256": "8ff4a113430ff7cbd8a2055ef3c4cec20f8844613f3620b186bafa8a4ec9c967"
+    },
+    "region-2-2026-11.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.25&longitude=77.82&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-2-2026-11.json",
+      "sha256": "f1ba9a4a974d36e40a6dc1c23a22eb6e8ae0687eb54e784694c9ce2922be2893"
+    },
+    "region-3-baseline.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.15&longitude=82.68&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-3-baseline.json",
+      "sha256": "79948346ed9ce2a9ebe6133128860f0062172e0a7bd4232236656650a4e5806d"
+    },
+    "region-3-2026-11.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.15&longitude=82.68&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-3-2026-11.json",
+      "sha256": "c8386e54f5aed64a7cfa32fd3c94ea78b7a198b4d4e4577ac022647941196a91"
+    },
+    "region-4-baseline.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=20.6&longitude=85.95&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-4-baseline.json",
+      "sha256": "a39fcb28128ccf04f2fae73df70496e0de2b3b2609bcc730ad3f38c7302ddeb6"
+    },
+    "region-4-2026-11.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=20.6&longitude=85.95&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-4-2026-11.json",
+      "sha256": "359785cf0f33b4403f00519dedd1c610031bbb43abcefbf88626f85206a829c4"
+    },
+    "region-5-baseline.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.85&longitude=79.48&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-5-baseline.json",
+      "sha256": "d0e599aae3a888fbf672e5a1beb68a5931c10cf45856917b11c0d5813ade5fcb"
+    },
+    "region-5-2026-11.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.85&longitude=79.48&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-5-2026-11.json",
+      "sha256": "8542436eb51198dca42126a48b78210f9a01c8bf56bdbac6ee4ab6c894780468"
+    },
+    "region-6-baseline.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.78&longitude=69.65&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-6-baseline.json",
+      "sha256": "7a782e0dfa16ea60386844d0f5b692e4088030d65b95467e1307a2529516317a"
+    },
+    "region-6-2026-11.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.78&longitude=69.65&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-6-2026-11.json",
+      "sha256": "0e99aeb34fb8f8c1bc7286c563b5a5f447c8c2549df0ec5ddf45f3cb55954026"
+    },
+    "region-7-baseline.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=14.28&longitude=80.12&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-7-baseline.json",
+      "sha256": "24d794ef446dc13b141af5b684f27956ec654dbe3476f38e4cbd54cc7d5eda9a"
+    },
+    "region-7-2026-11.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=14.28&longitude=80.12&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-7-2026-11.json",
+      "sha256": "fe0933f9f1f44f977ed0f14414338d7bba1a01110eb0c79e83899f0b33e03cec"
+    },
+    "region-8-baseline.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=23.76&longitude=86.18&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-8-baseline.json",
+      "sha256": "53e58daa9ff69f34bd9cd10b01613e02a2878304af11501688af10a59b80e637"
+    },
+    "region-8-2026-11.json": {
+      "url": "https://archive-api.open-meteo.com/v1/archive?latitude=23.76&longitude=86.18&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+      "file": "region-8-2026-11.json",
+      "sha256": "3fd06ef10b67bd27339a11bbb544da028f274b4f95ed6517fbe1be3b2f2caa6e"
+    }
+  },
+  "forecast_horizon_1_6m": [],
+  "outlook": {
+    "issued_date": "2026-12-10",
+    "summary": "A strong-to-very strong El Niño is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring.",
+    "source_url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+    "note": "Official qualitative outlook. No monthly point forecasts or confidence bands have been invented."
+  }
+}

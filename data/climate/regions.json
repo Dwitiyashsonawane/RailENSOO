@@ -1,0 +1,164 @@
+[
+  {
+    "name": "Korba-Bilaspur Basin",
+    "state": "Chhattisgarh",
+    "lat": 22.15,
+    "lon": 82.45,
+    "sources": {
+      "baseline": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.15&longitude=82.45&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-0-baseline.json",
+        "sha256": "cdc553a7db82b390cc027abd774e11b3938370ee10206701bbaed3fb02213db3"
+      },
+      "recent": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.15&longitude=82.45&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-0-2026-11.json",
+        "sha256": "6f5f32b5c3c4cbcba27b0e0e1f263734846e0c078dc694fa2510b01aa0747bd3"
+      }
+    }
+  },
+  {
+    "name": "Nagpur-Wardha-Chandrapur",
+    "state": "Maharashtra",
+    "lat": 20.65,
+    "lon": 79.12,
+    "sources": {
+      "baseline": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=20.65&longitude=79.12&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-1-baseline.json",
+        "sha256": "286dfd0d0fe8515e10daa66705fa1842837481afaf0efe53ba3190fb7314aa76"
+      },
+      "recent": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=20.65&longitude=79.12&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-1-2026-11.json",
+        "sha256": "706c2dd5f61812f07aed400e190ffb37df41d9d8dccb3593cce8ae02c4b9ab90"
+      }
+    }
+  },
+  {
+    "name": "Satpura Ghat-Itarsi",
+    "state": "Madhya Pradesh",
+    "lat": 22.25,
+    "lon": 77.82,
+    "sources": {
+      "baseline": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.25&longitude=77.82&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-2-baseline.json",
+        "sha256": "8ff4a113430ff7cbd8a2055ef3c4cec20f8844613f3620b186bafa8a4ec9c967"
+      },
+      "recent": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.25&longitude=77.82&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-2-2026-11.json",
+        "sha256": "f1ba9a4a974d36e40a6dc1c23a22eb6e8ae0687eb54e784694c9ce2922be2893"
+      }
+    }
+  },
+  {
+    "name": "Singrauli-Son Basin",
+    "state": "Madhya Pradesh",
+    "lat": 24.15,
+    "lon": 82.68,
+    "sources": {
+      "baseline": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.15&longitude=82.68&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-3-baseline.json",
+        "sha256": "79948346ed9ce2a9ebe6133128860f0062172e0a7bd4232236656650a4e5806d"
+      },
+      "recent": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=24.15&longitude=82.68&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-3-2026-11.json",
+        "sha256": "c8386e54f5aed64a7cfa32fd3c94ea78b7a198b4d4e4577ac022647941196a91"
+      }
+    }
+  },
+  {
+    "name": "Talcher-Paradip Coast",
+    "state": "Odisha",
+    "lat": 20.6,
+    "lon": 85.95,
+    "sources": {
+      "baseline": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=20.6&longitude=85.95&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-4-baseline.json",
+        "sha256": "a39fcb28128ccf04f2fae73df70496e0de2b3b2609bcc730ad3f38c7302ddeb6"
+      },
+      "recent": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=20.6&longitude=85.95&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-4-2026-11.json",
+        "sha256": "359785cf0f33b4403f00519dedd1c610031bbb43abcefbf88626f85206a829c4"
+      }
+    }
+  },
+  {
+    "name": "Godavari-Ramagundam",
+    "state": "Telangana",
+    "lat": 18.85,
+    "lon": 79.48,
+    "sources": {
+      "baseline": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.85&longitude=79.48&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-5-baseline.json",
+        "sha256": "d0e599aae3a888fbf672e5a1beb68a5931c10cf45856917b11c0d5813ade5fcb"
+      },
+      "recent": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.85&longitude=79.48&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-5-2026-11.json",
+        "sha256": "8542436eb51198dca42126a48b78210f9a01c8bf56bdbac6ee4ab6c894780468"
+      }
+    }
+  },
+  {
+    "name": "Kutch-Mundra Coast",
+    "state": "Gujarat",
+    "lat": 22.78,
+    "lon": 69.65,
+    "sources": {
+      "baseline": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.78&longitude=69.65&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-6-baseline.json",
+        "sha256": "7a782e0dfa16ea60386844d0f5b692e4088030d65b95467e1307a2529516317a"
+      },
+      "recent": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=22.78&longitude=69.65&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-6-2026-11.json",
+        "sha256": "0e99aeb34fb8f8c1bc7286c563b5a5f447c8c2549df0ec5ddf45f3cb55954026"
+      }
+    }
+  },
+  {
+    "name": "Nellore-Krishnapatnam Coast",
+    "state": "Andhra Pradesh",
+    "lat": 14.28,
+    "lon": 80.12,
+    "sources": {
+      "baseline": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=14.28&longitude=80.12&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-7-baseline.json",
+        "sha256": "24d794ef446dc13b141af5b684f27956ec654dbe3476f38e4cbd54cc7d5eda9a"
+      },
+      "recent": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=14.28&longitude=80.12&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-7-2026-11.json",
+        "sha256": "fe0933f9f1f44f977ed0f14414338d7bba1a01110eb0c79e83899f0b33e03cec"
+      }
+    }
+  },
+  {
+    "name": "Dhanbad-Bokaro Belt",
+    "state": "Jharkhand",
+    "lat": 23.76,
+    "lon": 86.18,
+    "sources": {
+      "baseline": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=23.76&longitude=86.18&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-8-baseline.json",
+        "sha256": "53e58daa9ff69f34bd9cd10b01613e02a2878304af11501688af10a59b80e637"
+      },
+      "recent": {
+        "url": "https://archive-api.open-meteo.com/v1/archive?latitude=23.76&longitude=86.18&start_date=2026-11-01&end_date=2026-11-30&daily=temperature_2m_mean%2Ctemperature_2m_max%2Cprecipitation_sum&timezone=Asia%2FKolkata&models=era5",
+        "file": "region-8-2026-11.json",
+        "sha256": "3fd06ef10b67bd27339a11bbb544da028f274b4f95ed6517fbe1be3b2f2caa6e"
+      }
+    }
+  }
+]

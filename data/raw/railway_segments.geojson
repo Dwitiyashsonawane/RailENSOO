@@ -1,0 +1,1708 @@
+{
+  "type": "FeatureCollection",
+  "name": "railway_segments_central_india",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MH-NAG-001",
+        "name": "Nagpur Central - Butibori Junction",
+        "state": "Maharashtra",
+        "region": "Nagpur",
+        "corridor": "Nagpur - Wardha Main Trunk",
+        "latitude": 21.0353,
+        "longitude": 79.0407,
+        "rainfall": 187.3,
+        "rainfall_anomaly": 0.24,
+        "temperature": 33.8,
+        "temperature_anomaly": 0.28,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 310,
+        "slope": 2.1,
+        "flood_frequency": 3,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.47,
+        "population_exposure": 0.8,
+        "track_length": 28.5,
+        "asset_criticality": 0.88,
+        "risk_score": 0.48,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.0882,
+            21.1458
+          ],
+          [
+            79.045,
+            21.035
+          ],
+          [
+            78.989,
+            20.925
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MH-NAG-002",
+        "name": "Butibori - Umred Branch Feeder",
+        "state": "Maharashtra",
+        "region": "Nagpur Rural",
+        "corridor": "Vidarbha Feeder Branch",
+        "latitude": 20.8907,
+        "longitude": 79.1463,
+        "rainfall": 234.5,
+        "rainfall_anomaly": 0.9,
+        "temperature": 33.9,
+        "temperature_anomaly": 0.1,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 290,
+        "slope": 1.4,
+        "flood_frequency": 2,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.49,
+        "population_exposure": 0.32,
+        "track_length": 34.0,
+        "asset_criticality": 0.42,
+        "risk_score": 0.22,
+        "risk_level": "LOW",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.989,
+            20.925
+          ],
+          [
+            79.125,
+            20.895
+          ],
+          [
+            79.325,
+            20.852
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MH-WAR-003",
+        "name": "Sindi - Wardha Junction",
+        "state": "Maharashtra",
+        "region": "Wardha",
+        "corridor": "Nagpur - Wardha Main Trunk",
+        "latitude": 20.7714,
+        "longitude": 78.6974,
+        "rainfall": 226.8,
+        "rainfall_anomaly": 1.05,
+        "temperature": 34.0,
+        "temperature_anomaly": -0.21,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 272,
+        "slope": 1.5,
+        "flood_frequency": 4,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.49,
+        "population_exposure": 0.65,
+        "track_length": 24.5,
+        "asset_criticality": 0.82,
+        "risk_score": 0.51,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.785,
+            20.801
+          ],
+          [
+            78.705,
+            20.768
+          ],
+          [
+            78.6022,
+            20.7453
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MH-WAR-004",
+        "name": "Wardha Junction - Sewagram Bypass",
+        "state": "Maharashtra",
+        "region": "Wardha",
+        "corridor": "Grand Trunk Junction",
+        "latitude": 20.7327,
+        "longitude": 78.6324,
+        "rainfall": 190.4,
+        "rainfall_anomaly": 0.45,
+        "temperature": 34.4,
+        "temperature_anomaly": -0.08,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 260,
+        "slope": 1.2,
+        "flood_frequency": 2,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.5,
+        "population_exposure": 0.62,
+        "track_length": 11.2,
+        "asset_criticality": 0.89,
+        "risk_score": 0.41,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.6022,
+            20.7453
+          ],
+          [
+            78.632,
+            20.732
+          ],
+          [
+            78.6631,
+            20.7208
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MH-AMR-005",
+        "name": "Wardha - Pulgaon Junction",
+        "state": "Maharashtra",
+        "region": "Amravati Border",
+        "corridor": "Mumbai - Howrah Westbound",
+        "latitude": 20.7341,
+        "longitude": 78.4684,
+        "rainfall": 205.6,
+        "rainfall_anomaly": 1.53,
+        "temperature": 35.0,
+        "temperature_anomaly": -0.05,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 285,
+        "slope": 2.4,
+        "flood_frequency": 3,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.48,
+        "population_exposure": 0.48,
+        "track_length": 31.0,
+        "asset_criticality": 0.78,
+        "risk_score": 0.47,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.6022,
+            20.7453
+          ],
+          [
+            78.485,
+            20.731
+          ],
+          [
+            78.318,
+            20.726
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MH-AMR-006",
+        "name": "Pulgaon - Arvi Narrow Gauge Link",
+        "state": "Maharashtra",
+        "region": "Wardha North",
+        "corridor": "Rural Agri Feeder",
+        "latitude": 20.8543,
+        "longitude": 78.276,
+        "rainfall": 182.5,
+        "rainfall_anomaly": 0.55,
+        "temperature": 34.8,
+        "temperature_anomaly": 0.05,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 325,
+        "slope": 2.0,
+        "flood_frequency": 1,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.49,
+        "population_exposure": 0.28,
+        "track_length": 35.0,
+        "asset_criticality": 0.35,
+        "risk_score": 0.13,
+        "risk_level": "LOW",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.318,
+            20.726
+          ],
+          [
+            78.285,
+            20.852
+          ],
+          [
+            78.225,
+            20.985
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MH-AMR-007",
+        "name": "Dhamangaon - Badnera Junction",
+        "state": "Maharashtra",
+        "region": "Amravati",
+        "corridor": "Mumbai - Howrah Westbound",
+        "latitude": 20.8489,
+        "longitude": 77.939,
+        "rainfall": 170.9,
+        "rainfall_anomaly": 0.47,
+        "temperature": 35.8,
+        "temperature_anomaly": -0.16,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 331,
+        "slope": 2.8,
+        "flood_frequency": 2,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.59,
+        "population_exposure": 0.7,
+        "track_length": 44.0,
+        "asset_criticality": 0.84,
+        "risk_score": 0.45,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.134,
+            20.778
+          ],
+          [
+            77.954,
+            20.852
+          ],
+          [
+            77.7289,
+            20.9167
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MH-BHA-008",
+        "name": "Nagpur East - Bhandara Road",
+        "state": "Maharashtra",
+        "region": "Bhandara",
+        "corridor": "Howrah - Mumbai Eastbound Trunk",
+        "latitude": 21.1689,
+        "longitude": 79.3617,
+        "rainfall": 244.3,
+        "rainfall_anomaly": 0.73,
+        "temperature": 34.4,
+        "temperature_anomaly": 0.62,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 275,
+        "slope": 1.7,
+        "flood_frequency": 4,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.51,
+        "population_exposure": 0.58,
+        "track_length": 58.0,
+        "asset_criticality": 0.85,
+        "risk_score": 0.52,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.0882,
+            21.1458
+          ],
+          [
+            79.352,
+            21.171
+          ],
+          [
+            79.645,
+            21.19
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MH-GON-009",
+        "name": "Bhandara Road - Tumsar Road Junction",
+        "state": "Maharashtra",
+        "region": "Gondia Border",
+        "corridor": "Howrah - Mumbai Eastbound Trunk",
+        "latitude": 21.2933,
+        "longitude": 79.7983,
+        "rainfall": 232.0,
+        "rainfall_anomaly": 0.01,
+        "temperature": 33.2,
+        "temperature_anomaly": -0.0,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 288,
+        "slope": 2.2,
+        "flood_frequency": 4,
+        "landslide_frequency": 1,
+        "heat_exposure": 0.44,
+        "population_exposure": 0.5,
+        "track_length": 34.5,
+        "asset_criticality": 0.8,
+        "risk_score": 0.44,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.645,
+            21.19
+          ],
+          [
+            79.805,
+            21.312
+          ],
+          [
+            79.945,
+            21.378
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MH-GON-010",
+        "name": "Tumsar Road - Tirodi Mineral Spur",
+        "state": "Maharashtra/MP",
+        "region": "Bhandara North",
+        "corridor": "Manganese Ore Freight Link",
+        "latitude": 21.5277,
+        "longitude": 79.8583,
+        "rainfall": 229.4,
+        "rainfall_anomaly": 0.44,
+        "temperature": 33.0,
+        "temperature_anomaly": 0.22,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 340,
+        "slope": 3.8,
+        "flood_frequency": 2,
+        "landslide_frequency": 1,
+        "heat_exposure": 0.43,
+        "population_exposure": 0.35,
+        "track_length": 42.0,
+        "asset_criticality": 0.55,
+        "risk_score": 0.29,
+        "risk_level": "LOW",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.945,
+            21.378
+          ],
+          [
+            79.885,
+            21.52
+          ],
+          [
+            79.745,
+            21.685
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MH-CHA-011",
+        "name": "Sewagram - Hinganghat Corridor",
+        "state": "Maharashtra",
+        "region": "Chandrapur Border",
+        "corridor": "Grand Trunk South Route",
+        "latitude": 20.6283,
+        "longitude": 78.752,
+        "rainfall": 189.2,
+        "rainfall_anomaly": 0.3,
+        "temperature": 35.8,
+        "temperature_anomaly": -0.03,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 242,
+        "slope": 1.4,
+        "flood_frequency": 3,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.57,
+        "population_exposure": 0.48,
+        "track_length": 34.0,
+        "asset_criticality": 0.81,
+        "risk_score": 0.42,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.6631,
+            20.7208
+          ],
+          [
+            78.752,
+            20.612
+          ],
+          [
+            78.841,
+            20.552
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MH-CHA-012",
+        "name": "Hinganghat - Warora Section",
+        "state": "Maharashtra",
+        "region": "Chandrapur",
+        "corridor": "Grand Trunk South Route",
+        "latitude": 20.379,
+        "longitude": 78.938,
+        "rainfall": 229.8,
+        "rainfall_anomaly": 1.34,
+        "temperature": 35.9,
+        "temperature_anomaly": -0.58,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 218,
+        "slope": 1.6,
+        "flood_frequency": 4,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.62,
+        "population_exposure": 0.46,
+        "track_length": 38.5,
+        "asset_criticality": 0.79,
+        "risk_score": 0.53,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.841,
+            20.552
+          ],
+          [
+            78.968,
+            20.354
+          ],
+          [
+            79.005,
+            20.231
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MH-CHA-013",
+        "name": "Warora - Chandrapur Junction",
+        "state": "Maharashtra",
+        "region": "Chandrapur",
+        "corridor": "Grand Trunk South Route",
+        "latitude": 20.0899,
+        "longitude": 79.1544,
+        "rainfall": 252.7,
+        "rainfall_anomaly": 1.46,
+        "temperature": 37.1,
+        "temperature_anomaly": -0.69,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 194,
+        "slope": 1.3,
+        "flood_frequency": 5,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.66,
+        "population_exposure": 0.75,
+        "track_length": 45.2,
+        "asset_criticality": 0.89,
+        "risk_score": 0.69,
+        "risk_level": "HIGH",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.005,
+            20.231
+          ],
+          [
+            79.162,
+            20.084
+          ],
+          [
+            79.2961,
+            19.9547
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MH-CHA-014",
+        "name": "Chandrapur - Balharshah Junction",
+        "state": "Maharashtra",
+        "region": "Chandrapur",
+        "corridor": "Grand Trunk Freight & Passenger Hub",
+        "latitude": 19.9029,
+        "longitude": 79.3157,
+        "rainfall": 239.1,
+        "rainfall_anomaly": 1.16,
+        "temperature": 38.2,
+        "temperature_anomaly": -0.01,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 185,
+        "slope": 1.1,
+        "flood_frequency": 6,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.77,
+        "population_exposure": 0.76,
+        "track_length": 13.8,
+        "asset_criticality": 0.94,
+        "risk_score": 0.71,
+        "risk_level": "HIGH",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.2961,
+            19.9547
+          ],
+          [
+            79.315,
+            19.902
+          ],
+          [
+            79.3361,
+            19.8519
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MP-NAG-015",
+        "name": "Nagpur North - Katol Section",
+        "state": "Maharashtra/MP",
+        "region": "Nagpur-MP Border",
+        "corridor": "Nagpur - Itarsi North Trunk",
+        "latitude": 21.2986,
+        "longitude": 78.8414,
+        "rainfall": 195.0,
+        "rainfall_anomaly": 0.39,
+        "temperature": 31.6,
+        "temperature_anomaly": -0.89,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 395,
+        "slope": 4.5,
+        "flood_frequency": 2,
+        "landslide_frequency": 1,
+        "heat_exposure": 0.28,
+        "population_exposure": 0.52,
+        "track_length": 52.0,
+        "asset_criticality": 0.83,
+        "risk_score": 0.4,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.0882,
+            21.1458
+          ],
+          [
+            78.852,
+            21.285
+          ],
+          [
+            78.584,
+            21.465
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MP-BET-016",
+        "name": "Katol - Narkher Junction",
+        "state": "Maharashtra/MP",
+        "region": "Narkher",
+        "corridor": "Nagpur - Itarsi North Trunk",
+        "latitude": 21.4973,
+        "longitude": 78.5513,
+        "rainfall": 200.7,
+        "rainfall_anomaly": 0.63,
+        "temperature": 32.5,
+        "temperature_anomaly": 0.5,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 420,
+        "slope": 5.2,
+        "flood_frequency": 1,
+        "landslide_frequency": 2,
+        "heat_exposure": 0.32,
+        "population_exposure": 0.45,
+        "track_length": 18.0,
+        "asset_criticality": 0.81,
+        "risk_score": 0.37,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.584,
+            21.465
+          ],
+          [
+            78.542,
+            21.492
+          ],
+          [
+            78.528,
+            21.535
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MP-BET-017",
+        "name": "Narkher - Multai Section",
+        "state": "Madhya Pradesh",
+        "region": "Betul",
+        "corridor": "Satpura Ascent Corridor",
+        "latitude": 21.6537,
+        "longitude": 78.3987,
+        "rainfall": 225.7,
+        "rainfall_anomaly": 0.56,
+        "temperature": 31.0,
+        "temperature_anomaly": 0.46,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 580,
+        "slope": 7.4,
+        "flood_frequency": 0,
+        "landslide_frequency": 5,
+        "heat_exposure": 0.22,
+        "population_exposure": 0.42,
+        "track_length": 38.0,
+        "asset_criticality": 0.86,
+        "risk_score": 0.43,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.528,
+            21.535
+          ],
+          [
+            78.412,
+            21.654
+          ],
+          [
+            78.256,
+            21.772
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MP-BET-018",
+        "name": "Multai - Betul Junction",
+        "state": "Madhya Pradesh",
+        "region": "Betul",
+        "corridor": "Satpura Plateau Corridor",
+        "latitude": 21.8395,
+        "longitude": 78.0811,
+        "rainfall": 262.3,
+        "rainfall_anomaly": 1.13,
+        "temperature": 29.4,
+        "temperature_anomaly": -0.43,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 655,
+        "slope": 5.8,
+        "flood_frequency": 1,
+        "landslide_frequency": 2,
+        "heat_exposure": 0.17,
+        "population_exposure": 0.58,
+        "track_length": 42.5,
+        "asset_criticality": 0.87,
+        "risk_score": 0.43,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.256,
+            21.772
+          ],
+          [
+            78.085,
+            21.845
+          ],
+          [
+            77.9022,
+            21.9014
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MP-HOS-019",
+        "name": "Betul - Maramjhiri Ghat Section",
+        "state": "Madhya Pradesh",
+        "region": "Satpura Ghats",
+        "corridor": "Maramjhiri - Dharakhoh Ghat",
+        "latitude": 22.0461,
+        "longitude": 77.8561,
+        "rainfall": 300.4,
+        "rainfall_anomaly": 0.79,
+        "temperature": 29.0,
+        "temperature_anomaly": -0.02,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 610,
+        "slope": 12.8,
+        "flood_frequency": 1,
+        "landslide_frequency": 6,
+        "heat_exposure": 0.12,
+        "population_exposure": 0.3,
+        "track_length": 35.0,
+        "asset_criticality": 0.96,
+        "risk_score": 0.58,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.9022,
+            21.9014
+          ],
+          [
+            77.854,
+            22.052
+          ],
+          [
+            77.812,
+            22.185
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MP-HOS-020",
+        "name": "Dharakhoh - Itarsi Junction",
+        "state": "Madhya Pradesh",
+        "region": "Hoshangabad",
+        "corridor": "Grand Central Junction Ingress",
+        "latitude": 22.408,
+        "longitude": 77.7841,
+        "rainfall": 297.1,
+        "rainfall_anomaly": 0.76,
+        "temperature": 33.0,
+        "temperature_anomaly": 0.45,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 305,
+        "slope": 6.5,
+        "flood_frequency": 4,
+        "landslide_frequency": 4,
+        "heat_exposure": 0.36,
+        "population_exposure": 0.82,
+        "track_length": 48.0,
+        "asset_criticality": 0.98,
+        "risk_score": 0.78,
+        "risk_level": "HIGH",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.812,
+            22.185
+          ],
+          [
+            77.785,
+            22.425
+          ],
+          [
+            77.7554,
+            22.6139
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MP-BPL-021",
+        "name": "Itarsi - Hoshangabad (Narmada Bridge)",
+        "state": "Madhya Pradesh",
+        "region": "Hoshangabad",
+        "corridor": "Itarsi - Bhopal Trunk",
+        "latitude": 22.6836,
+        "longitude": 77.7371,
+        "rainfall": 294.9,
+        "rainfall_anomaly": 1.46,
+        "temperature": 32.9,
+        "temperature_anomaly": -0.28,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 295,
+        "slope": 2.2,
+        "flood_frequency": 6,
+        "landslide_frequency": 1,
+        "heat_exposure": 0.41,
+        "population_exposure": 0.75,
+        "track_length": 18.0,
+        "asset_criticality": 0.95,
+        "risk_score": 0.69,
+        "risk_level": "HIGH",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.7554,
+            22.6139
+          ],
+          [
+            77.735,
+            22.685
+          ],
+          [
+            77.721,
+            22.752
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MP-BPL-022",
+        "name": "Hoshangabad - Habibganj (RKMP)",
+        "state": "Madhya Pradesh",
+        "region": "Bhopal",
+        "corridor": "Itarsi - Bhopal Trunk",
+        "latitude": 22.983,
+        "longitude": 77.582,
+        "rainfall": 242.9,
+        "rainfall_anomaly": 0.82,
+        "temperature": 32.7,
+        "temperature_anomaly": -0.11,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 465,
+        "slope": 3.8,
+        "flood_frequency": 2,
+        "landslide_frequency": 1,
+        "heat_exposure": 0.37,
+        "population_exposure": 0.85,
+        "track_length": 56.0,
+        "asset_criticality": 0.91,
+        "risk_score": 0.51,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.721,
+            22.752
+          ],
+          [
+            77.584,
+            22.985
+          ],
+          [
+            77.441,
+            23.212
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MP-BPL-023",
+        "name": "Habibganj - Bhopal Junction",
+        "state": "Madhya Pradesh",
+        "region": "Bhopal",
+        "corridor": "Capital Gateway",
+        "latitude": 23.2356,
+        "longitude": 77.4272,
+        "rainfall": 234.8,
+        "rainfall_anomaly": 0.51,
+        "temperature": 33.1,
+        "temperature_anomaly": 0.15,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 502,
+        "slope": 1.9,
+        "flood_frequency": 1,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.39,
+        "population_exposure": 0.9,
+        "track_length": 6.8,
+        "asset_criticality": 0.93,
+        "risk_score": 0.35,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.441,
+            23.212
+          ],
+          [
+            77.428,
+            23.235
+          ],
+          [
+            77.4126,
+            23.2599
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MP-JAB-024",
+        "name": "Itarsi - Pipariya Corridor",
+        "state": "Madhya Pradesh",
+        "region": "Narmada Valley",
+        "corridor": "Jabalpur Eastbound Line",
+        "latitude": 22.695,
+        "longitude": 78.0448,
+        "rainfall": 278.4,
+        "rainfall_anomaly": 1.03,
+        "temperature": 33.6,
+        "temperature_anomaly": 0.13,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 320,
+        "slope": 1.8,
+        "flood_frequency": 4,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.46,
+        "population_exposure": 0.55,
+        "track_length": 67.0,
+        "asset_criticality": 0.84,
+        "risk_score": 0.51,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.7554,
+            22.6139
+          ],
+          [
+            78.025,
+            22.712
+          ],
+          [
+            78.354,
+            22.759
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MP-JAB-025",
+        "name": "Pipariya - Narsinghpur Section",
+        "state": "Madhya Pradesh",
+        "region": "Narsinghpur",
+        "corridor": "Jabalpur Eastbound Line",
+        "latitude": 22.8557,
+        "longitude": 78.778,
+        "rainfall": 247.3,
+        "rainfall_anomaly": 0.43,
+        "temperature": 33.5,
+        "temperature_anomaly": 0.3,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 348,
+        "slope": 2.1,
+        "flood_frequency": 3,
+        "landslide_frequency": 1,
+        "heat_exposure": 0.45,
+        "population_exposure": 0.5,
+        "track_length": 84.0,
+        "asset_criticality": 0.82,
+        "risk_score": 0.45,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            78.354,
+            22.759
+          ],
+          [
+            78.784,
+            22.865
+          ],
+          [
+            79.1961,
+            22.9431
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "MP-JAB-026",
+        "name": "Narsinghpur - Jabalpur Junction",
+        "state": "Madhya Pradesh",
+        "region": "Jabalpur",
+        "corridor": "Jabalpur Eastbound Line",
+        "latitude": 23.0589,
+        "longitude": 79.5892,
+        "rainfall": 284.2,
+        "rainfall_anomaly": 0.71,
+        "temperature": 33.3,
+        "temperature_anomaly": 0.37,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 395,
+        "slope": 3.2,
+        "flood_frequency": 3,
+        "landslide_frequency": 1,
+        "heat_exposure": 0.4,
+        "population_exposure": 0.8,
+        "track_length": 86.0,
+        "asset_criticality": 0.9,
+        "risk_score": 0.56,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.1961,
+            22.9431
+          ],
+          [
+            79.585,
+            23.052
+          ],
+          [
+            79.9864,
+            23.1815
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "CG-GON-027",
+        "name": "Gondia - Dongargarh Ghat Section",
+        "state": "Chhattisgarh/MH",
+        "region": "Rajnandgaon Border",
+        "corridor": "Howrah - Mumbai Interstate Gateway",
+        "latitude": 21.3247,
+        "longitude": 80.493,
+        "rainfall": 298.4,
+        "rainfall_anomaly": 0.91,
+        "temperature": 33.9,
+        "temperature_anomaly": -0.14,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 338,
+        "slope": 5.4,
+        "flood_frequency": 4,
+        "landslide_frequency": 3,
+        "heat_exposure": 0.49,
+        "population_exposure": 0.4,
+        "track_length": 62.0,
+        "asset_criticality": 0.88,
+        "risk_score": 0.62,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.1961,
+            21.4602
+          ],
+          [
+            80.521,
+            21.325
+          ],
+          [
+            80.762,
+            21.189
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "CG-RAJ-028",
+        "name": "Dongargarh - Rajnandgaon",
+        "state": "Chhattisgarh",
+        "region": "Rajnandgaon",
+        "corridor": "Howrah - Mumbai Interstate Gateway",
+        "latitude": 21.1403,
+        "longitude": 80.9028,
+        "rainfall": 299.8,
+        "rainfall_anomaly": 1.01,
+        "temperature": 34.8,
+        "temperature_anomaly": 0.29,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 312,
+        "slope": 2.2,
+        "flood_frequency": 4,
+        "landslide_frequency": 1,
+        "heat_exposure": 0.52,
+        "population_exposure": 0.58,
+        "track_length": 31.0,
+        "asset_criticality": 0.82,
+        "risk_score": 0.53,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.762,
+            21.189
+          ],
+          [
+            80.912,
+            21.135
+          ],
+          [
+            81.0345,
+            21.097
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "CG-DUR-029",
+        "name": "Rajnandgaon - Durg Junction",
+        "state": "Chhattisgarh",
+        "region": "Durg-Bhilai",
+        "corridor": "Steel City Freight & Passenger Trunk",
+        "latitude": 21.1441,
+        "longitude": 81.1605,
+        "rainfall": 282.1,
+        "rainfall_anomaly": 0.96,
+        "temperature": 35.0,
+        "temperature_anomaly": 0.01,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 296,
+        "slope": 1.5,
+        "flood_frequency": 4,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.53,
+        "population_exposure": 0.82,
+        "track_length": 29.5,
+        "asset_criticality": 0.91,
+        "risk_score": 0.58,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            81.0345,
+            21.097
+          ],
+          [
+            81.162,
+            21.145
+          ],
+          [
+            81.2849,
+            21.1904
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "CG-RPR-030",
+        "name": "Durg - Bhilai - Raipur Junction",
+        "state": "Chhattisgarh",
+        "region": "Raipur",
+        "corridor": "Capital Industrial Corridor",
+        "latitude": 21.2173,
+        "longitude": 81.4315,
+        "rainfall": 272.7,
+        "rainfall_anomaly": 0.75,
+        "temperature": 35.3,
+        "temperature_anomaly": -0.27,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 288,
+        "slope": 1.2,
+        "flood_frequency": 4,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.62,
+        "population_exposure": 0.9,
+        "track_length": 37.0,
+        "asset_criticality": 0.93,
+        "risk_score": 0.6,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            81.2849,
+            21.1904
+          ],
+          [
+            81.38,
+            21.21
+          ],
+          [
+            81.6296,
+            21.2514
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "CG-BIL-031",
+        "name": "Raipur - Bhatapara Section",
+        "state": "Chhattisgarh",
+        "region": "Baloda Bazar",
+        "corridor": "Raipur - Bilaspur Coal Trunk",
+        "latitude": 21.4938,
+        "longitude": 81.7965,
+        "rainfall": 255.2,
+        "rainfall_anomaly": 0.37,
+        "temperature": 36.2,
+        "temperature_anomaly": 0.44,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 274,
+        "slope": 1.4,
+        "flood_frequency": 4,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.64,
+        "population_exposure": 0.52,
+        "track_length": 64.0,
+        "asset_criticality": 0.85,
+        "risk_score": 0.5,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            81.6296,
+            21.2514
+          ],
+          [
+            81.825,
+            21.495
+          ],
+          [
+            81.935,
+            21.735
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "CG-BIL-032",
+        "name": "Bhatapara - Bilaspur Junction",
+        "state": "Chhattisgarh",
+        "region": "Bilaspur",
+        "corridor": "SECR Zonal Headquarters Link",
+        "latitude": 21.9089,
+        "longitude": 82.0403,
+        "rainfall": 318.8,
+        "rainfall_anomaly": 0.94,
+        "temperature": 36.1,
+        "temperature_anomaly": -0.09,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 264,
+        "slope": 1.6,
+        "flood_frequency": 6,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.58,
+        "population_exposure": 0.8,
+        "track_length": 47.0,
+        "asset_criticality": 0.92,
+        "risk_score": 0.67,
+        "risk_level": "HIGH",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            81.935,
+            21.735
+          ],
+          [
+            82.045,
+            21.912
+          ],
+          [
+            82.1409,
+            22.0797
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "TS-MAN-033",
+        "name": "Balharshah - Sirpur Kaghaznagar",
+        "state": "Telangana/MH",
+        "region": "Kumuram Bheem",
+        "corridor": "Grand Trunk Interstate Gateway",
+        "latitude": 19.5895,
+        "longitude": 79.4154,
+        "rainfall": 227.1,
+        "rainfall_anomaly": 0.74,
+        "temperature": 38.8,
+        "temperature_anomaly": 0.27,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 178,
+        "slope": 2.1,
+        "flood_frequency": 3,
+        "landslide_frequency": 1,
+        "heat_exposure": 0.78,
+        "population_exposure": 0.5,
+        "track_length": 70.0,
+        "asset_criticality": 0.88,
+        "risk_score": 0.6,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.3361,
+            19.8519
+          ],
+          [
+            79.421,
+            19.585
+          ],
+          [
+            79.4891,
+            19.3315
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "TS-RAM-034",
+        "name": "Sirpur - Ramagundam Coal Belt",
+        "state": "Telangana",
+        "region": "Peddapalli",
+        "corridor": "Godavari Valley Thermal Trunk",
+        "latitude": 19.066,
+        "longitude": 79.4987,
+        "rainfall": 205.4,
+        "rainfall_anomaly": 0.43,
+        "temperature": 40.0,
+        "temperature_anomaly": 0.19,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 162,
+        "slope": 1.8,
+        "flood_frequency": 4,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.85,
+        "population_exposure": 0.7,
+        "track_length": 62.0,
+        "asset_criticality": 0.9,
+        "risk_score": 0.64,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.4891,
+            19.3315
+          ],
+          [
+            79.4939,
+            19.0664
+          ],
+          [
+            79.5132,
+            18.8
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "TS-KAZ-035",
+        "name": "Ramagundam - Kazipet Junction",
+        "state": "Telangana",
+        "region": "Hanamkonda",
+        "corridor": "Grand Trunk SCR Meridian",
+        "latitude": 18.465,
+        "longitude": 79.4639,
+        "rainfall": 199.0,
+        "rainfall_anomaly": 0.43,
+        "temperature": 38.7,
+        "temperature_anomaly": 0.14,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 270,
+        "slope": 2.6,
+        "flood_frequency": 3,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.76,
+        "population_exposure": 0.8,
+        "track_length": 98.0,
+        "asset_criticality": 0.92,
+        "risk_score": 0.62,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.5132,
+            18.8
+          ],
+          [
+            79.3756,
+            18.6167
+          ],
+          [
+            79.5028,
+            17.9784
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "segment_id": "TS-HYD-036",
+        "name": "Kazipet - Secunderabad Gateway",
+        "state": "Telangana",
+        "region": "Hyderabad Metro",
+        "corridor": "Capital Mainline Ingress",
+        "latitude": 17.6623,
+        "longitude": 79.0107,
+        "rainfall": 186.8,
+        "rainfall_anomaly": 0.55,
+        "temperature": 36.4,
+        "temperature_anomaly": -0.4,
+        "enso_index": -0.75,
+        "enso_state": "La Ni\u00f1a",
+        "iod_index": 0.42,
+        "elevation": 535,
+        "slope": 3.4,
+        "flood_frequency": 1,
+        "landslide_frequency": 0,
+        "heat_exposure": 0.58,
+        "population_exposure": 0.92,
+        "track_length": 132.0,
+        "asset_criticality": 0.94,
+        "risk_score": 0.51,
+        "risk_level": "MEDIUM",
+        "data_source_label": "Prototype demonstration data"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            79.5028,
+            17.9784
+          ],
+          [
+            79.15,
+            17.72
+          ],
+          [
+            78.889,
+            17.511
+          ],
+          [
+            78.5011,
+            17.4399
+          ]
+        ]
+      }
+    }
+  ]
+}
